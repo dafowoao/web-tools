@@ -1,29 +1,81 @@
 {
-  "updated": "2026-11-29 05:51 UTC",
-  "count": 12,
+  "updated": "2026-11-29 16:44 UTC",
+  "count": 10,
   "items": [
     {
-      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-      "url": "https://trost.co/venndetta/",
-      "desc": "Hi HN - I made a small daily puzzle&#x2F;trivia&#x2F;real-world knowledge game where you have to drag the Venn diagram to match the data. It&#x27;s a test of your intuition about real-world stats and ",
+      "title": "Google account banned due to Gemini usage",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1795902433,
-      "score": 43,
+      "ts": 1795960867,
+      "score": 361,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1795959784,
+      "score": 78,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Show HN: Archive95, an independent archive of the early web",
-      "url": "https://archive95.net/",
-      "desc": "Hi, my name is Ian and I&#x27;m the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web.While the Wayback Machine primar",
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "url": "https://danilafe.com/blog/verifiable_language/",
+      "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1795900671,
-      "score": 87,
-      "category": "llm",
+      "ts": 1795952244,
+      "score": 46,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1795949191,
+      "score": 396,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1795941703,
+      "score": 386,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1795941469,
+      "score": 129,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -35,8 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1795897177,
-      "score": 389,
-      "category": "llm",
+      "score": 527,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -48,98 +100,20 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1795896457,
-      "score": 358,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Pippin – Message your agents from any device",
-      "url": "https://pippin.chat",
-      "desc": "Hi guys,Made a quick way of messaging your agents when you&#x27;re out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795889878,
-      "score": 35,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795874979,
-      "score": 120,
+      "score": 528,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-      "url": "https://scriptor-pro.github.io/luciole-mono/",
-      "desc": "TLDR : Atkinson Hyperlegible Mono alternativeLuciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the C",
+      "title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
+      "url": "https://www.clawdtime.com/",
+      "desc": "I often use Codex&#x2F;Claude for long-running tasks such as coding or video editing and hate it when it gets stuck while I’m away from my computer. I want a way to check in and operate my computer wi",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1795870215,
-      "score": 167,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795867024,
-      "score": 298,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795862260,
-      "score": 952,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795727292,
-      "score": 40,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Nightmare mode: simulating disk failures",
-      "url": "https://antithesis.com/blog/2026/nightmare-mode/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795716790,
-      "score": 39,
+      "ts": 1795809127,
+      "score": 8,
       "category": "llm",
       "tags": [
         "国际"
@@ -152,8 +126,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1795613038,
-      "score": 63,
-      "category": "industry",
+      "score": 190,
+      "category": "tools",
       "tags": [
         "国际"
       ]
