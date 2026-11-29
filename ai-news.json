@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28 22:23 UTC",
-  "count": 10,
+  "updated": "2026-11-29 05:51 UTC",
+  "count": 12,
   "items": [
     {
       "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
@@ -9,8 +9,21 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1795902433,
-      "score": 11,
-      "category": "tools",
+      "score": 43,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "url": "https://archive95.net/",
+      "desc": "Hi, my name is Ian and I&#x27;m the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web.While the Wayback Machine primar",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1795900671,
+      "score": 87,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -22,20 +35,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1795897177,
-      "score": 103,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
-      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795896636,
-      "score": 21,
+      "score": 389,
       "category": "llm",
       "tags": [
         "国际"
@@ -48,8 +48,21 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1795896457,
-      "score": 162,
-      "category": "llm",
+      "score": 358,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: Pippin – Message your agents from any device",
+      "url": "https://pippin.chat",
+      "desc": "Hi guys,Made a quick way of messaging your agents when you&#x27;re out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1795889878,
+      "score": 35,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -61,7 +74,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1795874979,
-      "score": 78,
+      "score": 120,
       "category": "llm",
       "tags": [
         "国际"
@@ -74,7 +87,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1795870215,
-      "score": 139,
+      "score": 167,
       "category": "llm",
       "tags": [
         "国际"
@@ -87,8 +100,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1795867024,
-      "score": 235,
-      "category": "tools",
+      "score": 298,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -100,34 +113,47 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1795862260,
-      "score": 862,
+      "score": 952,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1795619813,
-      "score": 526,
-      "category": "tools",
+      "ts": 1795727292,
+      "score": 40,
+      "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+      "title": "Nightmare mode: simulating disk failures",
+      "url": "https://antithesis.com/blog/2026/nightmare-mode/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1795543845,
-      "score": 264,
-      "category": "tools",
+      "ts": 1795716790,
+      "score": 39,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Optimizing Rustc's next trait solver",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1795613038,
+      "score": 63,
+      "category": "industry",
       "tags": [
         "国际"
       ]
