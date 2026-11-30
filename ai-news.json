@@ -1,41 +1,106 @@
 {
-  "updated": "2026-11-29 16:44 UTC",
-  "count": 10,
+  "updated": "2026-11-30 01:48 UTC",
+  "count": 11,
   "items": [
     {
-      "title": "Google account banned due to Gemini usage",
-      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "title": "Eve's Revenge: What If AI Breaks RSA?",
+      "url": "https://niyikiza.com/posts/eves-revenge/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1795960867,
-      "score": 361,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "url": "https://pequalnp.com/pnp",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795959784,
-      "score": 78,
+      "ts": 1795998189,
+      "score": 9,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "title": "Rumours about AI lab cracking RSA-2048",
+      "url": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1795997076,
+      "score": 3,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "desc": "https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;amateur-astronome...",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1795995577,
+      "score": 107,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Porting Old Llamasoft Games to iOS",
+      "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1795995469,
+      "score": 14,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1795982042,
+      "score": 187,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1795977302,
+      "score": 665,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1795971774,
+      "score": 295,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "So you want to build a mainstream formally verifiable language",
       "url": "https://danilafe.com/blog/verifiable_language/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1795952244,
-      "score": 46,
+      "score": 99,
       "category": "industry",
       "tags": [
         "国际"
@@ -48,21 +113,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1795949191,
-      "score": 396,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795941703,
-      "score": 386,
-      "category": "industry",
+      "score": 600,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -74,60 +126,21 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1795941469,
-      "score": 129,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "desc": "Hey all!For the past few weeks, I&#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I gre",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795897177,
-      "score": 527,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795896457,
-      "score": 528,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
-      "url": "https://www.clawdtime.com/",
-      "desc": "I often use Codex&#x2F;Claude for long-running tasks such as coding or video editing and hate it when it gets stuck while I’m away from my computer. I want a way to check in and operate my computer wi",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795809127,
-      "score": 8,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Optimizing Rustc's next trait solver",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795613038,
-      "score": 190,
+      "score": 198,
       "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Study explains why radiation-triggered failures occur in electronics",
+      "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1795670049,
+      "score": 56,
+      "category": "industry",
       "tags": [
         "国际"
       ]
