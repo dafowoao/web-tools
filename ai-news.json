@@ -1,28 +1,54 @@
 {
-  "updated": "2026-11-30 01:48 UTC",
-  "count": 11,
+  "updated": "2026-11-30 14:55 UTC",
+  "count": 8,
   "items": [
     {
-      "title": "Eve's Revenge: What If AI Breaks RSA?",
-      "url": "https://niyikiza.com/posts/eves-revenge/",
+      "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
+      "url": "https://symphony.stavros.io",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1795998189,
+      "ts": 1796044379,
       "score": 9,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "url": "https://weights-as-code.pages.dev/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796043619,
+      "score": 169,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Rumours about AI lab cracking RSA-2048",
-      "url": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1795997076,
-      "score": 3,
+      "ts": 1796040568,
+      "score": 420,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+      "url": "https://news.ycombinator.com/item?id=50697631",
+      "desc": "I&#x27;m an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email said my busines",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796030921,
+      "score": 546,
       "category": "llm",
       "tags": [
         "国际"
@@ -35,21 +61,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1795995577,
-      "score": 107,
+      "score": 438,
       "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Porting Old Llamasoft Games to iOS",
-      "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795995469,
-      "score": 14,
-      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -61,8 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1795982042,
-      "score": 187,
-      "category": "tools",
+      "score": 552,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -74,8 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1795977302,
-      "score": 665,
-      "category": "tools",
+      "score": 921,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -87,59 +100,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1795971774,
-      "score": 295,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "So you want to build a mainstream formally verifiable language",
-      "url": "https://danilafe.com/blog/verifiable_language/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795952244,
-      "score": 99,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795949191,
-      "score": 600,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795941469,
-      "score": 198,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Study explains why radiation-triggered failures occur in electronics",
-      "url": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795670049,
-      "score": 56,
+      "score": 479,
       "category": "industry",
       "tags": [
         "国际"
