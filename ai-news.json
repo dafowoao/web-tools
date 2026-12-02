@@ -1,198 +1,185 @@
 {
-  "updated": "2026-12-01 06:27 UTC",
-  "count": 15,
+  "updated": "2026-12-02 05:25 UTC",
+  "count": 14,
   "items": [
     {
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "url": "https://blog.cloudflare.com/open-clairic/",
-      "desc": "",
+      "title": "Show HN: Open-Source Tour of Python",
+      "url": "https://tourofpython.dev",
+      "desc": "Getting ready for an interview and need to brush up on your python, here is a free alternative to paid python learning platforms",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796094538,
-      "score": 67,
+      "ts": 1796184303,
+      "score": 4,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Cause of FAA systems failure that grounded flights nationwide identified",
-      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "title": "Repository Is Maintained by the New Official Heretic Community",
+      "url": "https://github.com/Vinay-Umrethe/heretic",
       "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796178649,
+      "score": 75,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796176571,
+      "score": 70,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796172741,
+      "score": 153,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796160001,
+      "score": 105,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796157045,
+      "score": 97,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "desc": "https:&#x2F;&#x2F;x.com&#x2F;drmichaellevin&#x2F;status&#x2F;2097681695856058801https:&#x2F;&#x2F;www.mdpi.com&#x2F;2409-9287&#x2F;11&#x2F;5&#x2F;161",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796148355,
+      "score": 145,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Michael Caine has died",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "desc": "https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;cq99erdvv2v4thttps:&#x2F;&#x2F;www.theguardian.com&#x2F;film&#x2F;2026&#x2F;dec&#x2F;01&#x2F;michael-caine-a...https:&#x2F;&#x2F;www.nytimes.com&",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796144952,
+      "score": 639,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796142479,
+      "score": 361,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "desc": "https:&#x2F;&#x2F;www.fastcompany.com&#x2F;91650570&#x2F;chaotic-rollout-anthrop...",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796139469,
+      "score": 540,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "desc": "https:&#x2F;&#x2F;www.l3harris.com&#x2F;newsroom&#x2F;press-release&#x2F;2026&#x2F;11&#x2F;l3ha...",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796093129,
-      "score": 8,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "From one Claude Code session to a team of agents",
-      "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796092207,
-      "score": 29,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Best Buy will officially sell physical media in stores again",
-      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796079506,
-      "score": 338,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "url": "https://cirg.org/statements/1/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796079332,
-      "score": 501,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-      "url": "https://bel.belfortlabs.com/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796077639,
-      "score": 116,
+      "score": 212,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "url": "https://www.crowdgpt.net/",
+      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+      "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796068081,
-      "score": 395,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796064546,
-      "score": 207,
+      "ts": 1795998065,
+      "score": 65,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-      "desc": "",
+      "title": "Show HN: Learn Japanese kanji by understanding their parts",
+      "url": "https://p.migdal.pl/kanly/",
+      "desc": "Hi!Since I was traveling to Japan, I wanted to learn the basics. I started with hiragana and katakana with an app-for-one https:&#x2F;&#x2F;github.com&#x2F;stared&#x2F;vibe-japanese (beware, some mnem",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796062305,
-      "score": 201,
+      "ts": 1795973699,
+      "score": 34,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "A Visual Guide to Agent Harnesses",
-      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "title": "TCP/IP over the air with LinHT",
+      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796057117,
-      "score": 238,
+      "ts": 1795957156,
+      "score": 139,
       "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "desc": "See also \nhttps:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;nov&#x2F;30&#x2F;anthropic...https:&#x2F;&#x2F;scottaaronson.blog&#x2F;?p=10405",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796053296,
-      "score": 540,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "We Must Pace the Frontier, Part 2",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "desc": "https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;11&#x2F;30&#x2F;tech&#x2F;anthropic-pause-ai-model...",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796045752,
-      "score": 440,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "url": "https://weights-as-code.pages.dev/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796043619,
-      "score": 503,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Rail Cube in Prolog",
-      "url": "https://chen.cat/prolog/railcube/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795948393,
-      "score": 38,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Understanding FAT16 – an interactive filesystem explainer",
-      "url": "https://fat16.asciitweezers.com/",
-      "desc": "I made this explorable explanation of the FAT16 filesystem. This was largely to satisfy my own childhood curiosity about the defrag screen, but I thought others might appreciate it too.It&#x27;s very ",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1795881601,
-      "score": 56,
-      "category": "industry",
       "tags": [
         "国际"
       ]
