@@ -1,7 +1,59 @@
 {
-  "updated": "2026-12-04 07:32 UTC",
-  "count": 13,
+  "updated": "2026-12-04 16:39 UTC",
+  "count": 12,
   "items": [
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796400011,
+      "score": 61,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796392324,
+      "score": 108,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796391338,
+      "score": 331,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796369084,
+      "score": 317,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
     {
       "title": "Plain Text Accounting",
       "url": "https://plaintextaccounting.org/",
@@ -9,21 +61,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796358563,
-      "score": 3,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796357652,
-      "score": 136,
-      "category": "industry",
+      "score": 128,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -35,8 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796350332,
-      "score": 549,
-      "category": "llm",
+      "score": 886,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -48,21 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796345748,
-      "score": 453,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Personal Finance in Claude",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796343785,
-      "score": 147,
-      "category": "industry",
+      "score": 773,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -74,8 +100,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796332834,
-      "score": 75,
-      "category": "llm",
+      "score": 140,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -87,7 +113,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796322542,
-      "score": 400,
+      "score": 486,
       "category": "industry",
       "tags": [
         "国际"
@@ -100,8 +126,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796318453,
-      "score": 816,
-      "category": "industry",
+      "score": 1002,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -113,46 +139,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796313154,
-      "score": 477,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-      "url": "https://github.com/giovantenne/nixorium",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796307312,
-      "score": 137,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Mistral Crash Dynamics, aka Crashtral",
-      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796306545,
-      "score": 158,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
-      "url": "https://github.com/adriantips/boltossource",
-      "desc": "hi hn, decided to post about my operating system, BoltOS. its an x64-86 hobby os written completley from scratch for desktop, and orange pi zero3 (ARM version using U-Boot). Its about 170K lines of co",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796280672,
-      "score": 19,
+      "score": 548,
       "category": "llm",
       "tags": [
         "国际"
@@ -165,7 +152,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796245464,
-      "score": 209,
+      "score": 266,
       "category": "tools",
       "tags": [
         "国际"
