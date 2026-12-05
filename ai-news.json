@@ -1,29 +1,42 @@
 {
-  "updated": "2026-12-05 02:15 UTC",
-  "count": 12,
+  "updated": "2026-12-05 12:57 UTC",
+  "count": 9,
   "items": [
     {
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
+      "ts": 1796467398,
+      "score": 89,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "desc": "https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;main&#x2F;preprints&#x2F;Exotic-fo...",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
       "ts": 1796435773,
-      "score": 11,
+      "score": 215,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
-      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796432931,
-      "score": 20,
-      "category": "industry",
+      "ts": 1796432570,
+      "score": 168,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -35,7 +48,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796430762,
-      "score": 150,
+      "score": 660,
       "category": "llm",
       "tags": [
         "国际"
@@ -48,46 +61,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796421684,
-      "score": 65,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "url": "https://offlaneai.com/",
-      "desc": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on boa",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796417892,
-      "score": 26,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "url": "https://github.com/needlestack/lest-c64",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796412805,
-      "score": 105,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Who is accountable for the acts of AI systems?",
-      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796412057,
-      "score": 44,
+      "score": 209,
       "category": "llm",
       "tags": [
         "国际"
@@ -100,7 +74,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796407399,
-      "score": 310,
+      "score": 373,
       "category": "llm",
       "tags": [
         "国际"
@@ -113,8 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796400199,
-      "score": 224,
-      "category": "llm",
+      "score": 323,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -126,21 +100,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796400011,
-      "score": 776,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796391338,
-      "score": 570,
-      "category": "industry",
+      "score": 925,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -152,7 +113,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796369084,
-      "score": 487,
+      "score": 610,
       "category": "industry",
       "tags": [
         "国际"
