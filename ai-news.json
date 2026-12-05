@@ -1,107 +1,133 @@
 {
-  "updated": "2026-12-05 12:57 UTC",
-  "count": 9,
+  "updated": "2026-12-05 22:36 UTC",
+  "count": 12,
   "items": [
     {
-      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "url": "https://d20bench.com",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796467398,
-      "score": 89,
+      "ts": 1796506736,
+      "score": 4,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "desc": "https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;main&#x2F;preprints&#x2F;Exotic-fo...",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796435773,
-      "score": 215,
+      "ts": 1796505656,
+      "score": 64,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "url": "https://andonlabs.com/evals/mmm-bench",
+      "title": "All-Attention Transformer",
+      "url": "https://arxiv.org/abs/1907.01470",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796432570,
-      "score": 168,
+      "ts": 1796503920,
+      "score": 17,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796503381,
+      "score": 169,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "desc": "",
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "url": "https://ibexlang.org/polars.html",
+      "desc": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF&#x27;s. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame:    fr",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796430762,
-      "score": 660,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "desc": "https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796421684,
-      "score": 209,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796407399,
-      "score": 373,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "url": "https://github.com/weavon/weavon",
-      "desc": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single ",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796400199,
-      "score": 323,
+      "ts": 1796495876,
+      "score": 20,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "desc": "https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796491351,
+      "score": 715,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796400011,
-      "score": 925,
+      "ts": 1796485116,
+      "score": 266,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796480629,
+      "score": 92,
       "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796477817,
+      "score": 77,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796475968,
+      "score": 104,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -113,8 +139,21 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796369084,
-      "score": 610,
-      "category": "industry",
+      "score": 680,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "13 Years' Data Fuels NASA's Prithvi AI Model",
+      "url": "https://quantumzeitgeist.com/nasa-prithvi-ai-years-data/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796244043,
+      "score": 16,
+      "category": "llm",
       "tags": [
         "国际"
       ]
