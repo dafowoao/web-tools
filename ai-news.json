@@ -1,28 +1,119 @@
 {
-  "updated": "2026-12-05 22:36 UTC",
-  "count": 12,
+  "updated": "2026-12-06 06:00 UTC",
+  "count": 13,
   "items": [
     {
-      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
-      "url": "https://d20bench.com",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796506736,
-      "score": 4,
+      "ts": 1796529836,
+      "score": 92,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Time to Replace the Managers with AI?",
+      "url": "https://openexecutive.ai",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796529508,
+      "score": 5,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+      "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796505656,
-      "score": 64,
+      "ts": 1796529494,
+      "score": 3,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796524200,
+      "score": 44,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796523252,
+      "score": 68,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Six Experts on Reclaiming AI for the Public Good",
+      "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796522656,
+      "score": 14,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796515588,
+      "score": 219,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796515587,
+      "score": 42,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796512383,
+      "score": 125,
       "category": "tools",
       "tags": [
         "国际"
@@ -35,34 +126,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796503920,
-      "score": 17,
+      "score": 42,
       "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Anthropic is not living up to its ideals",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796503381,
-      "score": 169,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
-      "url": "https://ibexlang.org/polars.html",
-      "desc": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF&#x27;s. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame:    fr",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796495876,
-      "score": 20,
-      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -74,7 +139,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796491351,
-      "score": 715,
+      "score": 1031,
       "category": "tools",
       "tags": [
         "国际"
@@ -87,8 +152,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796485116,
-      "score": 266,
-      "category": "industry",
+      "score": 367,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -100,59 +165,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796480629,
-      "score": 92,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "url": "https://kidger.site/thoughts/just-know-stuff/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796477817,
-      "score": 77,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "url": "https://github.com/openai/mcpfs",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796475968,
-      "score": 104,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796369084,
-      "score": 680,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "13 Years' Data Fuels NASA's Prithvi AI Model",
-      "url": "https://quantumzeitgeist.com/nasa-prithvi-ai-years-data/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796244043,
-      "score": 16,
+      "score": 132,
       "category": "llm",
       "tags": [
         "国际"
