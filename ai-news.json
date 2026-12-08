@@ -1,55 +1,146 @@
 {
-  "updated": "2026-12-08 04:49 UTC",
-  "count": 9,
+  "updated": "2026-12-08 20:02 UTC",
+  "count": 15,
   "items": [
     {
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "url": "https://zhoujingyu.com/nedo/",
+      "title": "Why I worry about superhuman AI persuasion",
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796695403,
-      "score": 53,
+      "ts": 1796757316,
+      "score": 17,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Beyond the Theorem Economy",
-      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
-      "desc": "Previous writing by David Bessis includes his article “The fall of the theorem economy” (https:&#x2F;&#x2F;davidbessis.substack.com&#x2F;p&#x2F;the-fall-of-the-theorem-economy) which was widely shared",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796687779,
-      "score": 72,
+      "ts": 1796753367,
+      "score": 486,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796752255,
+      "score": 70,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-      "url": "https://getfrostbyte.dev/?via=hn",
-      "desc": "Hi HN! I&#x27;m Thomas.I&#x27;ve been triyng to build and plan apps since I was 13 (I&#x27;m 22 now). I&#x27;ve tried using Trello, Notion, Linear and a few other tools, but none of them have really h",
+      "title": "State of AI 2026 by OpenRouter",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796686716,
-      "score": 7,
+      "ts": 1796749216,
+      "score": 138,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Ask HN: Is learning a waste of time?",
-      "url": "https://news.ycombinator.com/item?id=50797973",
-      "desc": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon a",
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796665056,
-      "score": 456,
+      "ts": 1796744063,
+      "score": 129,
       "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796741333,
+      "score": 425,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "desc": "I don&#x27;t think I&#x27;m alone, or at least I don&#x27;t want to think that I am, when I say that I&#x27;m equally excited about all the things that AI, agentic coding, and frontier models are allo",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796739902,
+      "score": 393,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "url": "https://github.com/riseandignite/minimail",
+      "desc": "I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client.It runs locally, uses my Claude Code subscription and connects to Claude&#x2F;",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796734056,
+      "score": 14,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Local LLM Development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796730209,
+      "score": 119,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "desc": "2016: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=131341832018: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=1774568810 years ago today, I posted on here because I didn&#x27;t know what",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796717854,
+      "score": 1272,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796686446,
+      "score": 667,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -61,60 +152,47 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796657946,
-      "score": 239,
+      "score": 472,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Tesla and SpaceX end talks over merger",
-      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-      "desc": "https:&#x2F;&#x2F;apnews.com&#x2F;article&#x2F;tesla-spacex-elon-musk-merger-ma-...https:&#x2F;&#x2F;www.wsj.com&#x2F;livecoverage&#x2F;stock-market-today-dow-sp-5...",
+      "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
+      "url": "https://news.ycombinator.com/item?id=50782864",
+      "desc": "Hi all,Clx 0.6.0 is out. It&#x27;s an ahead-of-time Lua 5.5 native compiler that produce standalone native executables, object files, or static libraries.The main highlight in 0.6.0 is that clx now pa",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796645530,
-      "score": 331,
+      "ts": 1796554902,
+      "score": 83,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+      "url": "https://norsewanderer.com/blog/BlogDSK7.html",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796643317,
-      "score": 536,
-      "category": "tools",
+      "ts": 1796508600,
+      "score": 64,
+      "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-      "desc": "",
+      "title": "Show HN: FiiO Snowsky Disc player custom firmware",
+      "url": "https://github.com/olegantonyan/discfw",
+      "desc": "This player packs some serious hardware, but plagued by poor software - a common theme in this niche unfortunately.discfw is new rootfs built in buildroot on top of stock kernel. Among improvements to",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796518553,
-      "score": 117,
+      "ts": 1796503076,
+      "score": 24,
       "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
-      "url": "https://github.com/gfire-sigs/gvx",
-      "desc": "Hi HackerNews, I&#x27;m the author of gvx.I created gvx to execute Linux containers on macOS, Windows, Linux, and Android inside a unprivileged process. It runs gVisor&#x27;s Sentry application kernel",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796484015,
-      "score": 63,
-      "category": "llm",
       "tags": [
         "国际"
       ]
