@@ -1,107 +1,120 @@
 {
-  "updated": "2026-12-07 14:43 UTC",
-  "count": 8,
+  "updated": "2026-12-08 04:49 UTC",
+  "count": 9,
   "items": [
     {
-      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
-      "url": "https://news.ycombinator.com/item?id=50795410",
-      "desc": "This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach.According to HIBP, the compromised data includes names,",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796652415,
-      "score": 46,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Low-Poly Version of Helsinki",
-      "url": "https://helsinki.catjam.fi/",
-      "desc": "After getting inspired by the breadth of open data available by the city of Helsinki (like https:&#x2F;&#x2F;www.hel.fi&#x2F;en&#x2F;decision-making&#x2F;information-on-helsink...), I decided to make ",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796634376,
-      "score": 54,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796627283,
-      "score": 135,
+      "ts": 1796695403,
+      "score": 53,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "desc": "",
+      "title": "Beyond the Theorem Economy",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "desc": "Previous writing by David Bessis includes his article “The fall of the theorem economy” (https:&#x2F;&#x2F;davidbessis.substack.com&#x2F;p&#x2F;the-fall-of-the-theorem-economy) which was widely shared",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796613571,
-      "score": 196,
+      "ts": 1796687779,
+      "score": 72,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
-      "desc": "",
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "desc": "Hi HN! I&#x27;m Thomas.I&#x27;ve been triyng to build and plan apps since I was 13 (I&#x27;m 22 now). I&#x27;ve tried using Trello, Notion, Linear and a few other tools, but none of them have really h",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796613045,
-      "score": 133,
+      "ts": 1796686716,
+      "score": 7,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "desc": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon a",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796665056,
+      "score": 456,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "desc": "",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "desc": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn&#x27;t r",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796588953,
-      "score": 402,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
-      "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
-      "desc": "https:&#x2F;&#x2F;edc.intel.com&#x2F;content&#x2F;www&#x2F;us&#x2F;en&#x2F;design&#x2F;ipla&#x2F;software...https:&#x2F;&#x2F;edc.intel.com&#x2F;content&#x2F;www&#x2F;us&#x2F;en&#x2F;design&#x2F;produ",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796543627,
-      "score": 368,
+      "ts": 1796657946,
+      "score": 239,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "title": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "desc": "https:&#x2F;&#x2F;apnews.com&#x2F;article&#x2F;tesla-spacex-elon-musk-merger-ma-...https:&#x2F;&#x2F;www.wsj.com&#x2F;livecoverage&#x2F;stock-market-today-dow-sp-5...",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796645530,
+      "score": 331,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796515588,
-      "score": 668,
-      "category": "industry",
+      "ts": 1796643317,
+      "score": 536,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796518553,
+      "score": 117,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+      "url": "https://github.com/gfire-sigs/gvx",
+      "desc": "Hi HackerNews, I&#x27;m the author of gvx.I created gvx to execute Linux containers on macOS, Windows, Linux, and Android inside a unprivileged process. It runs gVisor&#x27;s Sentry application kernel",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796484015,
+      "score": 63,
+      "category": "llm",
       "tags": [
         "国际"
       ]
