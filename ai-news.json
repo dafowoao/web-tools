@@ -1,67 +1,93 @@
 {
-  "updated": "2026-12-08 20:02 UTC",
-  "count": 15,
+  "updated": "2026-12-09 09:55 UTC",
+  "count": 10,
   "items": [
     {
-      "title": "Why I worry about superhuman AI persuasion",
-      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "url": "https://daemonless.io/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796757316,
-      "score": 17,
+      "ts": 1796789102,
+      "score": 54,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "desc": "https:&#x2F;&#x2F;investor.gamestop.com&#x2F;news-releases&#x2F;news-details&#x2F;202...",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796776334,
+      "score": 262,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796753367,
-      "score": 486,
-      "category": "llm",
+      "ts": 1796762377,
+      "score": 185,
+      "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796759850,
+      "score": 345,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796754327,
+      "score": 154,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Copilot Fusion",
       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796752255,
-      "score": 70,
+      "score": 201,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "State of AI 2026 by OpenRouter",
+      "title": "State of AI, 2026",
       "url": "https://openrouter.ai/state-of-ai/2026",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796749216,
-      "score": 138,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Anthropic makes first payment in record £1.1B settlement",
-      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796744063,
-      "score": 129,
+      "score": 467,
       "category": "tools",
       "tags": [
         "国际"
@@ -74,7 +100,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796741333,
-      "score": 425,
+      "score": 879,
       "category": "llm",
       "tags": [
         "国际"
@@ -87,111 +113,20 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796739902,
-      "score": 393,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-      "url": "https://github.com/riseandignite/minimail",
-      "desc": "I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client.It runs locally, uses my Claude Code subscription and connects to Claude&#x2F;",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796734056,
-      "score": 14,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Local LLM Development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796730209,
-      "score": 119,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ten years ago I asked HN for help",
-      "url": "https://news.ycombinator.com/item?id=50805617",
-      "desc": "2016: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=131341832018: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=1774568810 years ago today, I posted on here because I didn&#x27;t know what",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796717854,
-      "score": 1272,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796686446,
-      "score": 667,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "desc": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn&#x27;t r",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796657946,
-      "score": 472,
+      "score": 888,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
-      "url": "https://news.ycombinator.com/item?id=50782864",
-      "desc": "Hi all,Clx 0.6.0 is out. It&#x27;s an ahead-of-time Lua 5.5 native compiler that produce standalone native executables, object files, or static libraries.The main highlight in 0.6.0 is that clx now pa",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796554902,
-      "score": 83,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
-      "url": "https://norsewanderer.com/blog/BlogDSK7.html",
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796508600,
-      "score": 64,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: FiiO Snowsky Disc player custom firmware",
-      "url": "https://github.com/olegantonyan/discfw",
-      "desc": "This player packs some serious hardware, but plagued by poor software - a common theme in this niche unfortunately.discfw is new rootfs built in buildroot on top of stock kernel. Among improvements to",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796503076,
-      "score": 24,
+      "ts": 1796730209,
+      "score": 369,
       "category": "tools",
       "tags": [
         "国际"
