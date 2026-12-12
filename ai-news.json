@@ -1,16 +1,133 @@
 {
-  "updated": "2026-12-11 09:58 UTC",
-  "count": 12,
+  "updated": "2026-12-12 05:12 UTC",
+  "count": 15,
   "items": [
     {
-      "title": "How to Make Real Pixel Art Games with AI",
-      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796969966,
-      "score": 122,
+      "ts": 1797039276,
+      "score": 27,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Railway Websites: host static sites for free",
+      "url": "https://blog.railway.com/p/railway-websites",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797036239,
+      "score": 18,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "TensorFlow Enters Maintenance Mode",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797031567,
+      "score": 51,
       "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797023571,
+      "score": 336,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "desc": "https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797015468,
+      "score": 1272,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797009176,
+      "score": 191,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797006982,
+      "score": 398,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "desc": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be ",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797004635,
+      "score": 162,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "desc": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796992085,
+      "score": 1900,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796979421,
+      "score": 938,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -22,112 +139,21 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796965221,
-      "score": 425,
+      "score": 1109,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "desc": "",
+      "title": "Show HN: My experiment in adapting HackerTube's model to other fields",
+      "url": "https://producertube.org/",
+      "desc": "Personally, I find ‘commercial’ recommendation engines and content discovery apps really s̶u̶c̶k̶ frustrating. HackerTube (https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50319510) showed the expe",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796956794,
-      "score": 589,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "desc": "https:&#x2F;&#x2F;applescoop.org&#x2F;story&#x2F;anthropic-model-4-gaberil-secre...",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796954315,
-      "score": 204,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Pretraining data can play a large role in misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796953326,
-      "score": 170,
+      "ts": 1796933993,
+      "score": 14,
       "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Artex: AI autonomous penetration testing system",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796949096,
-      "score": 136,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
-      "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796937365,
-      "score": 1,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
-      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796931570,
-      "score": 137,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796923054,
-      "score": 518,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-      "url": "https://news.ycombinator.com/item?id=50840628",
-      "desc": "Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - ",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1796921276,
-      "score": 74,
-      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -139,20 +165,33 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796796704,
-      "score": 5,
-      "category": "industry",
+      "score": 88,
+      "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "title": "Show HN: Atlas of Spheres (homotopy groups, lean)",
+      "url": "https://spheres.konradvoelkel.com/",
+      "desc": "I let Claude read &gt; 4000 research papers on the homotopy groups of spheres to compile an atlas of what&#x27;s known to humanity about the (motivic&#x2F;C2-eq&#x2F;&#x2F;(un)stable) homotopy groups ",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1796749407,
+      "score": 5,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "France's first electronic instrument library to open in Saint-Denis",
+      "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1796780073,
-      "score": 261,
+      "ts": 1796727217,
+      "score": 41,
       "category": "tools",
       "tags": [
         "国际"
