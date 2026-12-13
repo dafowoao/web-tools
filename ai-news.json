@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-12 23:43 UTC",
-  "count": 12,
+  "updated": "2026-12-13 11:53 UTC",
+  "count": 7,
   "items": [
     {
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "url": "https://math.mit.edu/~drew/erh/",
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797115726,
-      "score": 12,
-      "category": "tools",
+      "ts": 1797123938,
+      "score": 217,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -22,33 +22,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797114396,
-      "score": 6,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797111337,
-      "score": 99,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797109202,
-      "score": 69,
+      "score": 66,
       "category": "industry",
       "tags": [
         "国际"
@@ -61,8 +35,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797100546,
-      "score": 47,
-      "category": "tools",
+      "score": 106,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -74,8 +48,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797095095,
-      "score": 130,
-      "category": "llm",
+      "score": 242,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -87,8 +61,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797085154,
-      "score": 193,
-      "category": "llm",
+      "score": 413,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -100,47 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797078880,
-      "score": 79,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797055761,
-      "score": 694,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Railway Websites: host static sites for free",
-      "url": "https://blog.railway.com/p/railway-websites",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797036239,
-      "score": 51,
+      "score": 176,
       "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
-      "url": "https://news.ycombinator.com/item?id=50859956",
-      "desc": "A lot of enterprises, startups and individuals are building their own version of a software factory. Everyone is re-inventing their own ticket to code system with more or less success.Why doesn’t Anth",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797026664,
-      "score": 81,
-      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -152,8 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1796929636,
-      "score": 54,
-      "category": "tools",
+      "score": 91,
+      "category": "llm",
       "tags": [
         "国际"
       ]
