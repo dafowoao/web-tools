@@ -1,28 +1,132 @@
 {
-  "updated": "2026-12-15 18:32 UTC",
-  "count": 13,
+  "updated": "2026-12-16 09:06 UTC",
+  "count": 14,
   "items": [
     {
-      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "title": "I don't want to brag but I solved cell phones in the classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797352249,
-      "score": 71,
+      "ts": 1797396840,
+      "score": 312,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+      "url": "https://github.com/yazinsai/localgpt",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797395752,
+      "score": 6,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: Is the mood tense?",
+      "url": "https://news.ycombinator.com/item?id=50914832",
+      "desc": "Hello Hackernews,I know this is probably a very vague question but I just want to make sure I am not the only one who feels like this since the proliferation of AI, that software development in genera",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797394838,
+      "score": 33,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
-      "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797352088,
-      "score": 118,
+      "ts": 1797391599,
+      "score": 196,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797385332,
+      "score": 131,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797382954,
+      "score": 65,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "desc": "https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysi...",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797372440,
+      "score": 397,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797371854,
+      "score": 227,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "url": "https://news.ycombinator.com/item?id=50910683",
+      "desc": "Hacker News&#x27; speedy navigation is one of my favorite things about the site.In fact, for years HN has been my unofficial internet connectivity test.But for the past few days, there&#x27;s been a n",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797368563,
+      "score": 253,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "desc": "I&#x27;m probably not alone in sitting through lots of demos of vibecoded internal toolsThings to automate certain repetitive workflows, etc... and every demo ends like &quot;here&#x27;s where you can",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797357729,
+      "score": 340,
       "category": "tools",
       "tags": [
         "国际"
@@ -35,59 +139,20 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797351564,
-      "score": 52,
-      "category": "tools",
+      "score": 214,
+      "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "url": "https://arxiv.org/abs/2612.19018",
-      "desc": "",
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "desc": "When I was young and naïve, I was in love with AWS Lambda. Only billed when it&#x27;s used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things.No root a",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797349466,
-      "score": 23,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://news.ycombinator.com/item?id=50906074",
-      "desc": "I&#x27;m a junior dev, and my productivity has gone crazy with new AI developments, but it&#x27;s also just expected growth. How do I make sure I&#x27;m not just a human proxy for my agents and can ac",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797348374,
-      "score": 255,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
-      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797347741,
-      "score": 28,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Perplexity: The Browser in the Agent API",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797347639,
-      "score": 59,
+      "ts": 1797347439,
+      "score": 122,
       "category": "tools",
       "tags": [
         "国际"
@@ -100,60 +165,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797346427,
-      "score": 106,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
-      "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797333149,
-      "score": 85,
+      "score": 423,
       "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797295310,
-      "score": 863,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "url": "https://twitter.com/paulg/status/2132515722815316160",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797272733,
-      "score": 312,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797268351,
-      "score": 610,
-      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -165,8 +178,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797111983,
-      "score": 131,
-      "category": "tools",
+      "score": 180,
+      "category": "industry",
       "tags": [
         "国际"
       ]
