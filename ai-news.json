@@ -1,42 +1,146 @@
 {
-  "updated": "2026-12-16 09:06 UTC",
+  "updated": "2026-12-16 20:49 UTC",
   "count": 14,
   "items": [
     {
-      "title": "I don't want to brag but I solved cell phones in the classroom",
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797396840,
-      "score": 312,
+      "ts": 1797451645,
+      "score": 49,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
-      "url": "https://github.com/yazinsai/localgpt",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797395752,
-      "score": 6,
+      "ts": 1797448505,
+      "score": 58,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: A relief map you can pour water on",
+      "url": "https://tactile.earth/cloudburst/",
+      "desc": "Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox&#x2F;OSM",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797447669,
+      "score": 28,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "LoomNano: Three tiny transformers you can train from scratch",
+      "url": "https://github.com/kaicianflone/LoomNano",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797442807,
+      "score": 51,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797440035,
+      "score": 171,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Ask HN: Is the mood tense?",
-      "url": "https://news.ycombinator.com/item?id=50914832",
-      "desc": "Hello Hackernews,I know this is probably a very vague question but I just want to make sure I am not the only one who feels like this since the proliferation of AI, that software development in genera",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797394838,
-      "score": 33,
+      "ts": 1797438290,
+      "score": 159,
       "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797438197,
+      "score": 216,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797438123,
+      "score": 320,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797437008,
+      "score": 542,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797436499,
+      "score": 448,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797434346,
+      "score": 309,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -48,33 +152,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797391599,
-      "score": 196,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797385332,
-      "score": 131,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797382954,
-      "score": 65,
+      "score": 480,
       "category": "tools",
       "tags": [
         "国际"
@@ -87,99 +165,21 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797372440,
-      "score": 397,
+      "score": 600,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+      "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797371854,
-      "score": 227,
+      "ts": 1797283895,
+      "score": 49,
       "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: Is Hacker News getting slower?",
-      "url": "https://news.ycombinator.com/item?id=50910683",
-      "desc": "Hacker News&#x27; speedy navigation is one of my favorite things about the site.In fact, for years HN has been my unofficial internet connectivity test.But for the past few days, there&#x27;s been a n",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797368563,
-      "score": 253,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "url": "https://news.ycombinator.com/item?id=50908326",
-      "desc": "I&#x27;m probably not alone in sitting through lots of demos of vibecoded internal toolsThings to automate certain repetitive workflows, etc... and every demo ends like &quot;here&#x27;s where you can",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797357729,
-      "score": 340,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797351564,
-      "score": 214,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-      "url": "https://news.ycombinator.com/item?id=50905886",
-      "desc": "When I was young and naïve, I was in love with AWS Lambda. Only billed when it&#x27;s used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things.No root a",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797347439,
-      "score": 122,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797346427,
-      "score": 423,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797111983,
-      "score": 180,
-      "category": "industry",
       "tags": [
         "国际"
       ]
