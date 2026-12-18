@@ -1,7 +1,59 @@
 {
-  "updated": "2026-12-18 04:07 UTC",
+  "updated": "2026-12-18 14:42 UTC",
   "count": 11,
   "items": [
+    {
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "desc": "meet.hn creator here.With meet.hn trending again (https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50947153), I&#x27;d like to discuss adding &#x2F;meet to HN itself again.When I reached out to dan",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797596718,
+      "score": 97,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797583447,
+      "score": 235,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797571804,
+      "score": 185,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "url": "https://www.gr.inc/releases/relic",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797568330,
+      "score": 96,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
     {
       "title": "Pangram Bounty Claimed",
       "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
@@ -9,46 +61,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797547568,
-      "score": 180,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "macOS securityd hands the System keychain master key to any process",
-      "url": "https://seriot.ch/security/macos_securityd_system.html",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797543851,
-      "score": 30,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-      "url": "https://www.workatastartup.com/jobs/131519",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797541210,
-      "score": 1,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-      "url": "https://whiteboard.build/",
-      "desc": "Hello, we&#x27;re the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It&#x27;s similar to internal code review tools at Anthropic [1].Each Whiteboard",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797536130,
-      "score": 40,
+      "score": 271,
       "category": "tools",
       "tags": [
         "国际"
@@ -61,8 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797532437,
-      "score": 1082,
-      "category": "industry",
+      "score": 1514,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -74,8 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797529422,
-      "score": 379,
-      "category": "industry",
+      "score": 520,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -87,21 +100,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797527134,
-      "score": 529,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-      "url": "https://openii.gs/",
-      "desc": "This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren&#x27;t documented or even intended to be u",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797517876,
-      "score": 52,
-      "category": "llm",
+      "score": 634,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -113,8 +113,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797517481,
-      "score": 653,
-      "category": "industry",
+      "score": 744,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -126,7 +126,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797489756,
-      "score": 112,
+      "score": 385,
       "category": "llm",
       "tags": [
         "国际"
@@ -139,8 +139,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797482647,
-      "score": 502,
-      "category": "llm",
+      "score": 796,
+      "category": "tools",
       "tags": [
         "国际"
       ]
