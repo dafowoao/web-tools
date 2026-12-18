@@ -1,7 +1,98 @@
 {
-  "updated": "2026-12-18 14:42 UTC",
-  "count": 11,
+  "updated": "2026-12-18 20:20 UTC",
+  "count": 17,
   "items": [
+    {
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797619692,
+      "score": 97,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797617817,
+      "score": 55,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
+      "desc": "&quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797617076,
+      "score": 57,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: What is the point of LICENCE in AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "desc": "If everyone is using AI, and it&#x27;s assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.From a society an",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797613172,
+      "score": 81,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797611592,
+      "score": 416,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797610501,
+      "score": 387,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797609879,
+      "score": 305,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
     {
       "title": "Ask HN: Should HN have its own /meet page?",
       "url": "https://news.ycombinator.com/item?id=50950472",
@@ -9,8 +100,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797596718,
-      "score": 97,
-      "category": "industry",
+      "score": 258,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -22,7 +113,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797583447,
-      "score": 235,
+      "score": 405,
       "category": "llm",
       "tags": [
         "国际"
@@ -35,7 +126,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797571804,
-      "score": 185,
+      "score": 254,
       "category": "industry",
       "tags": [
         "国际"
@@ -48,8 +139,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797568330,
-      "score": 96,
-      "category": "industry",
+      "score": 131,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -61,8 +152,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797547568,
-      "score": 271,
-      "category": "tools",
+      "score": 304,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -74,8 +165,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797532437,
-      "score": 1514,
-      "category": "llm",
+      "score": 1627,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -87,7 +178,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797529422,
-      "score": 520,
+      "score": 561,
       "category": "llm",
       "tags": [
         "国际"
@@ -100,8 +191,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797527134,
-      "score": 634,
-      "category": "industry",
+      "score": 661,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -113,8 +204,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797517481,
-      "score": 744,
-      "category": "tools",
+      "score": 754,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -126,21 +217,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797489756,
-      "score": 385,
+      "score": 475,
       "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Unshredding the Epstein Files",
-      "url": "https://thijs.net/posts/epstein-files-unshredded",
-      "desc": "https:&#x2F;&#x2F;jmail.world&#x2F;jshred",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797482647,
-      "score": 796,
-      "category": "tools",
       "tags": [
         "国际"
       ]
