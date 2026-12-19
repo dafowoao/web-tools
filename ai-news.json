@@ -1,29 +1,42 @@
 {
-  "updated": "2026-12-18 20:20 UTC",
-  "count": 17,
+  "updated": "2026-12-19 04:01 UTC",
+  "count": 12,
   "items": [
     {
-      "title": "M 7.1 – East of Hokkaido, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-      "desc": "",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "desc": "in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797619692,
-      "score": 97,
-      "category": "llm",
+      "ts": 1797649638,
+      "score": 27,
+      "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797617817,
-      "score": 55,
-      "category": "llm",
+      "ts": 1797635844,
+      "score": 342,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797623838,
+      "score": 235,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -35,21 +48,21 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797617076,
-      "score": 57,
-      "category": "llm",
+      "score": 240,
+      "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Ask HN: What is the point of LICENCE in AI age?",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
       "url": "https://news.ycombinator.com/item?id=50954030",
       "desc": "If everyone is using AI, and it&#x27;s assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.From a society an",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797613172,
-      "score": 81,
-      "category": "llm",
+      "score": 153,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -61,7 +74,20 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797611592,
-      "score": 416,
+      "score": 636,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: Intentional Typos on HN?",
+      "url": "https://news.ycombinator.com/item?id=50953555",
+      "desc": "Is anyone noticing an uptick of odd typos? I&#x27;m used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native ",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797611464,
+      "score": 73,
       "category": "industry",
       "tags": [
         "国际"
@@ -74,8 +100,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797610501,
-      "score": 387,
-      "category": "industry",
+      "score": 605,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -87,7 +113,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797609879,
-      "score": 305,
+      "score": 416,
       "category": "tools",
       "tags": [
         "国际"
@@ -100,7 +126,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797596718,
-      "score": 258,
+      "score": 334,
       "category": "tools",
       "tags": [
         "国际"
@@ -113,111 +139,20 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797583447,
-      "score": 405,
+      "score": 506,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
+      "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
+      "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797571804,
-      "score": 254,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "url": "https://www.gr.inc/releases/relic",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797568330,
-      "score": 131,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Pangram Bounty Claimed",
-      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797547568,
-      "score": 304,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797532437,
-      "score": 1627,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797529422,
-      "score": 561,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797527134,
-      "score": 661,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "desc": "Hey,Long time lurker here.I simply don&#x27;t know where to ask for advice.\nMy company&#x27;s billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can&#x27;",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797517481,
-      "score": 754,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797489756,
-      "score": 475,
+      "ts": 1797438204,
+      "score": 27,
       "category": "llm",
       "tags": [
         "国际"
