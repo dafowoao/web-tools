@@ -1,29 +1,68 @@
 {
-  "updated": "2026-12-19 19:31 UTC",
-  "count": 11,
+  "updated": "2026-12-19 22:47 UTC",
+  "count": 13,
   "items": [
     {
-      "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
-      "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797706356,
-      "score": 9,
+      "ts": 1797715761,
+      "score": 159,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797713385,
+      "score": 8,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797710521,
+      "score": 32,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797708401,
+      "score": 95,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "It's Time to Declaude",
-      "url": "https://twitter.com/ylecun/status/2134295429923676256",
-      "desc": "",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "desc": "I offer &quot;services&quot; - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It&#x27;s arbitrary.",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797706274,
-      "score": 13,
-      "category": "llm",
+      "ts": 1797707901,
+      "score": 280,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -35,7 +74,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797704970,
-      "score": 185,
+      "score": 842,
       "category": "tools",
       "tags": [
         "国际"
@@ -48,21 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797702093,
-      "score": 24,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797699496,
-      "score": 62,
-      "category": "tools",
+      "score": 55,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -74,8 +100,21 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797696891,
-      "score": 933,
-      "category": "llm",
+      "score": 1499,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Linux in the Land of LLMs [video]",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797696512,
+      "score": 39,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -83,11 +122,11 @@
     {
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "desc": "",
+      "desc": "https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797689184,
-      "score": 1196,
+      "score": 1758,
       "category": "llm",
       "tags": [
         "国际"
@@ -100,47 +139,34 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797667499,
-      "score": 892,
+      "score": 1017,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Ask HN: How can one help improve open models?",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "desc": "in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
+      "title": "Show HN: Assert – A new way to review software",
+      "url": "https://news.ycombinator.com/item?id=50957838",
+      "desc": "Hi HN!I’m Devin, one of the co-founders here at Assert. We think a few things should change about how we build software as coding agents become more capable. So we built a dedicated environment for de",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797649638,
-      "score": 388,
+      "ts": 1797630681,
+      "score": 26,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797644719,
-      "score": 665,
+      "ts": 1797619630,
+      "score": 84,
       "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797623838,
-      "score": 400,
-      "category": "industry",
       "tags": [
         "国际"
       ]
