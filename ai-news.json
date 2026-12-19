@@ -1,29 +1,94 @@
 {
-  "updated": "2026-12-19 13:52 UTC",
-  "count": 12,
+  "updated": "2026-12-19 19:31 UTC",
+  "count": 11,
   "items": [
     {
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+      "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797687562,
-      "score": 3,
+      "ts": 1797706356,
+      "score": 9,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "It's Time to Declaude",
+      "url": "https://twitter.com/ylecun/status/2134295429923676256",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797706274,
+      "score": 13,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
-      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "desc": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I&#x27;ve been using OpenAI",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797704970,
+      "score": 185,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797683766,
-      "score": 9,
+      "ts": 1797702093,
+      "score": 24,
       "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797699496,
+      "score": 62,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797696891,
+      "score": 933,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797689184,
+      "score": 1196,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -35,20 +100,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797667499,
-      "score": 483,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
-      "url": "https://mlnews.fyi/",
-      "desc": "I&#x27;m learning ML at the moment + having fun creating &quot;news&quot; sites where agents can do content discovery (see https:&#x2F;&#x2F;tradernews.fyi and https:&#x2F;&#x2F;venturenews.fyi).ML Ne",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797665136,
-      "score": 23,
+      "score": 892,
       "category": "llm",
       "tags": [
         "国际"
@@ -61,7 +113,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797649638,
-      "score": 310,
+      "score": 388,
       "category": "tools",
       "tags": [
         "国际"
@@ -74,20 +126,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797644719,
-      "score": 598,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797635844,
-      "score": 509,
+      "score": 665,
       "category": "tools",
       "tags": [
         "国际"
@@ -100,60 +139,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797623838,
-      "score": 350,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "url": "https://github.com/emberian/swarmholler",
-      "desc": "&quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797617076,
-      "score": 322,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797611592,
-      "score": 743,
+      "score": 400,
       "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797610501,
-      "score": 717,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797609879,
-      "score": 454,
-      "category": "tools",
       "tags": [
         "国际"
       ]
