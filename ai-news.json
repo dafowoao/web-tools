@@ -1,7 +1,72 @@
 {
-  "updated": "2026-12-20 09:56 UTC",
-  "count": 13,
+  "updated": "2026-12-20 16:54 UTC",
+  "count": 14,
   "items": [
+    {
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797780224,
+      "score": 13,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "desc": "- Use lists instead of long paragraphs. - One prediction per list item.\nHistorical:2026: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=462973482025: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;i",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797779161,
+      "score": 15,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797770243,
+      "score": 900,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "desc": "Hey HN! I&#x27;m John, the solo dev behind Canvas Browser.I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?After a few mon",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797760206,
+      "score": 244,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797753106,
+      "score": 45,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
     {
       "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
       "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
@@ -9,7 +74,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797728355,
-      "score": 260,
+      "score": 339,
       "category": "tools",
       "tags": [
         "国际"
@@ -22,34 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797720427,
-      "score": 767,
+      "score": 920,
       "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "SSHush – a policy-aware SSH agent",
-      "url": "https://sshu.sh/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797719277,
-      "score": 72,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797713385,
-      "score": 82,
-      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -61,21 +100,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797710521,
-      "score": 100,
+      "score": 137,
       "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "url": "https://news.ycombinator.com/item?id=50968901",
-      "desc": "I offer &quot;services&quot; - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It&#x27;s arbitrary.",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797707901,
-      "score": 674,
-      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -87,8 +113,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797704970,
-      "score": 1466,
-      "category": "llm",
+      "score": 1707,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -100,21 +126,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797696891,
-      "score": 1903,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Linux in the Land of LLMs [video]",
-      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797696512,
-      "score": 80,
-      "category": "industry",
+      "score": 2040,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -126,7 +139,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797689184,
-      "score": 2426,
+      "score": 2749,
       "category": "industry",
       "tags": [
         "国际"
@@ -139,8 +152,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797619630,
-      "score": 279,
-      "category": "llm",
+      "score": 344,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -152,7 +165,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797473752,
-      "score": 63,
+      "score": 126,
       "category": "industry",
       "tags": [
         "国际"
@@ -165,8 +178,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797424813,
-      "score": 38,
-      "category": "industry",
+      "score": 53,
+      "category": "llm",
       "tags": [
         "国际"
       ]
