@@ -1,7 +1,33 @@
 {
-  "updated": "2026-12-20 16:54 UTC",
-  "count": 14,
+  "updated": "2026-12-20 23:05 UTC",
+  "count": 13,
   "items": [
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797796325,
+      "score": 236,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797785870,
+      "score": 174,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
     {
       "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
       "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
@@ -9,8 +35,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797780224,
-      "score": 13,
-      "category": "industry",
+      "score": 74,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -22,8 +48,21 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797779161,
-      "score": 15,
-      "category": "tools",
+      "score": 299,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "desc": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantag",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797775958,
+      "score": 148,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -35,8 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797770243,
-      "score": 900,
-      "category": "industry",
+      "score": 1325,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -48,21 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797760206,
-      "score": 244,
+      "score": 383,
       "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Can Archives Remain Open in the Age of AI?",
-      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797753106,
-      "score": 45,
-      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -74,34 +100,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797728355,
-      "score": 339,
+      "score": 373,
       "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797720427,
-      "score": 920,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797710521,
-      "score": 137,
-      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -113,21 +113,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797704970,
-      "score": 1707,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797696891,
-      "score": 2040,
-      "category": "tools",
+      "score": 1807,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -139,8 +126,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797689184,
-      "score": 2749,
-      "category": "industry",
+      "score": 2844,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -152,8 +139,21 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797619630,
-      "score": 344,
-      "category": "industry",
+      "score": 365,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797605484,
+      "score": 277,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -165,20 +165,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797473752,
-      "score": 126,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
-      "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797424813,
-      "score": 53,
+      "score": 156,
       "category": "llm",
       "tags": [
         "国际"
