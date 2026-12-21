@@ -1,7 +1,137 @@
 {
-  "updated": "2026-12-20 23:05 UTC",
-  "count": 13,
+  "updated": "2026-12-21 04:11 UTC",
+  "count": 17,
   "items": [
+    {
+      "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+      "url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797824245,
+      "score": 5,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797822548,
+      "score": 64,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797818311,
+      "score": 76,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797817519,
+      "score": 91,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797816652,
+      "score": 191,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797814208,
+      "score": 279,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797813677,
+      "score": 282,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "url": "https://news.ycombinator.com/item?id=50983558",
+      "desc": "Windows NT 4.0&#x27;s AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. ",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797813004,
+      "score": 61,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797810636,
+      "score": 554,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Mixture-of-Loops Transformer",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797806223,
+      "score": 59,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
     {
       "title": "I got a live feed of everyone's Gemini chat titles",
       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
@@ -9,8 +139,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797796325,
-      "score": 236,
-      "category": "industry",
+      "score": 561,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -22,7 +152,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797785870,
-      "score": 174,
+      "score": 237,
       "category": "industry",
       "tags": [
         "国际"
@@ -35,8 +165,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797780224,
-      "score": 74,
-      "category": "tools",
+      "score": 96,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -48,20 +178,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797779161,
-      "score": 299,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: Future of AI?",
-      "url": "https://news.ycombinator.com/item?id=50977135",
-      "desc": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantag",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797775958,
-      "score": 148,
+      "score": 431,
       "category": "llm",
       "tags": [
         "国际"
@@ -74,8 +191,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797770243,
-      "score": 1325,
-      "category": "llm",
+      "score": 1453,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -87,60 +204,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797760206,
-      "score": 383,
+      "score": 447,
       "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "desc": "https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e62799757b9ca899...",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797728355,
-      "score": 373,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "desc": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I&#x27;ve been using OpenAI",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797704970,
-      "score": 1807,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "desc": "See also https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797689184,
-      "score": 2844,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "City Wikis could make the internet kinda fun again",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797619630,
-      "score": 365,
-      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -152,21 +217,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797605484,
-      "score": 277,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "url": "https://news.ycombinator.com/item?id=50929628",
-      "desc": "This year I gained access to the minutes of the Simula Standards Group. I&#x27;m doing a study on the evolution of the language.As a side effect and to my surprise, the document assumed to be the 1986",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797473752,
-      "score": 156,
-      "category": "llm",
+      "score": 383,
+      "category": "industry",
       "tags": [
         "国际"
       ]
