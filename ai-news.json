@@ -1,7 +1,98 @@
 {
-  "updated": "2026-12-21 17:36 UTC",
-  "count": 15,
+  "updated": "2026-12-22 01:58 UTC",
+  "count": 17,
   "items": [
+    {
+      "title": "With models later than Claude 5.5, structured outputs might never match schema",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797902641,
+      "score": 4,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797898179,
+      "score": 62,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797897540,
+      "score": 63,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Apple Container",
+      "url": "https://github.com/apple/container",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797896562,
+      "score": 92,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797893771,
+      "score": 40,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797882757,
+      "score": 442,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "desc": "System card: https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb...",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797881762,
+      "score": 978,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
     {
       "title": "Japan favoured by AI models when tested on open-ended cultural questions",
       "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
@@ -9,8 +100,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797871761,
-      "score": 20,
-      "category": "llm",
+      "score": 73,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -22,21 +113,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797868202,
-      "score": 95,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "I hope Anthropic don’t bring an end to our luck",
-      "url": "https://simmsreeve.com/blog/lucky/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797864465,
-      "score": 702,
-      "category": "llm",
+      "score": 276,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -48,7 +126,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797861481,
-      "score": 371,
+      "score": 542,
       "category": "tools",
       "tags": [
         "国际"
@@ -57,12 +135,12 @@
     {
       "title": "GPT‑Ada helps physicists make progress on decades-old problems",
       "url": "https://openai.com/index/gpt-ada-physics/",
-      "desc": "",
+      "desc": "Related: https:&#x2F;&#x2F;www.math.columbia.edu&#x2F;~woit&#x2F;wordpress&#x2F;?p=16057",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797861381,
-      "score": 214,
-      "category": "llm",
+      "score": 336,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -74,8 +152,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797857686,
-      "score": 209,
-      "category": "tools",
+      "score": 328,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -87,111 +165,59 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797855903,
-      "score": 104,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "url": "https://words.filippo.io/yubikey-agent-pqc/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797818369,
-      "score": 182,
+      "score": 218,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Unexpected goal drift during use of an internal model",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-      "desc": "https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;openai-halts-ai-experiment-...",
+      "title": "Show HN: I built an HTML tool that decodes HN comment history",
+      "url": "https://abixb.github.io/hindsight/",
+      "desc": "Hello HN,This place has been a blessing and a proving ground for my intellect (on most days) for the past ~9 years now, and I&#x27;ve been lurking here since before even signing up. This was the first",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797807607,
-      "score": 506,
+      "ts": 1797813836,
+      "score": 29,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Mixture-of-Loops Transformer",
-      "url": "https://arxiv.org/abs/2611.34923",
+      "title": "How the carrier snail carefully dresses itself",
+      "url": "https://news.umich.edu/fit-check-how-the-carrier-snail-carefully-dresses-itself/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797806223,
-      "score": 160,
+      "ts": 1797798527,
+      "score": 18,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "The Secret Pipe Saving Europe's Most Fairytale Lake",
+      "url": "https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797660688,
+      "score": 65,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "desc": "",
+      "title": "Vending-Bench 3",
+      "url": "https://andonlabs.com/evals/vending-bench-3",
+      "desc": "Hi HN!\nI&#x27;m Lukas from Andon Labs. We just posted Vending-Bench 3 where teams of AI agents run a vending enterprise, buying and selling machines and writing their own business software.Vending-Ben",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797796325,
-      "score": 831,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: What are your predictions for 2027?",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "desc": "- Use lists instead of long paragraphs. - One prediction per list item.\nHistorical:2026: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=462973482025: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;i",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797779161,
-      "score": 724,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Good Rag: Typography details and meticulous typesetting",
-      "url": "https://goodrag.design/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797638609,
-      "score": 82,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
-      "url": "https://forkscript.com/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797626217,
-      "score": 28,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Mistral 5 Architecture Notes",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797605484,
-      "score": 572,
+      "ts": 1797646077,
+      "score": 89,
       "category": "industry",
       "tags": [
         "国际"
