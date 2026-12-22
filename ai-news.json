@@ -1,16 +1,107 @@
 {
-  "updated": "2026-12-22 01:58 UTC",
-  "count": 17,
+  "updated": "2026-12-22 11:00 UTC",
+  "count": 19,
   "items": [
     {
-      "title": "With models later than Claude 5.5, structured outputs might never match schema",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+      "title": "Astra Refuses to Write Code",
+      "url": "https://news.ycombinator.com/item?id=51004152",
+      "desc": "This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through ",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797932786,
+      "score": 11,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "desc": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797932174,
+      "score": 182,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "desc": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797924878,
+      "score": 396,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "desc": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.With the recent guardrails changes, I no longer trust the model to write secure code.Where did ",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797924088,
+      "score": 390,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797902641,
-      "score": 4,
+      "ts": 1797919514,
+      "score": 683,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797910765,
+      "score": 83,
       "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "desc": "Ran this gist verbatim for my family tree: https:&#x2F;&#x2F;gist.github.com&#x2F;steveruizok&#x2F;9741dbc3726334adbc037f7316aa1914&quot;Opus 5.6&#x27;s safeguards stopped the response above&quot;",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797906342,
+      "score": 483,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797905896,
+      "score": 730,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -22,8 +113,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797898179,
-      "score": 62,
-      "category": "llm",
+      "score": 481,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -35,21 +126,21 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797897540,
-      "score": 63,
+      "score": 580,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Apple Container",
+      "title": "Apple Container (2025)",
       "url": "https://github.com/apple/container",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797896562,
-      "score": 92,
-      "category": "industry",
+      "score": 219,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -61,8 +152,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797893771,
-      "score": 40,
-      "category": "llm",
+      "score": 92,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -70,12 +161,12 @@
     {
       "title": "Upload your agent logs to accelerate open-source LLM research",
       "url": "https://commontraces.org/",
-      "desc": "",
+      "desc": "See also https:&#x2F;&#x2F;www.jonat.li&#x2F;writing&#x2F;share-your-traces",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797882757,
-      "score": 442,
-      "category": "llm",
+      "score": 770,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -87,21 +178,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797881762,
-      "score": 978,
+      "score": 1187,
       "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797871761,
-      "score": 73,
-      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -113,99 +191,47 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797868202,
-      "score": 276,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797861481,
-      "score": 542,
+      "score": 316,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "desc": "Related: https:&#x2F;&#x2F;www.math.columbia.edu&#x2F;~woit&#x2F;wordpress&#x2F;?p=16057",
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "desc": "This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data.\nUnder MiFIR and the older M",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797861381,
-      "score": 336,
+      "ts": 1797843301,
+      "score": 187,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "title": "From Modern Alchemy to a New Renaissance – MCC (1986) [pdf]",
+      "url": "https://bucket.colo.to/mcc.pdf",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797857686,
-      "score": 328,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "I am not afraid for the future of mathematics",
-      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797855903,
-      "score": 218,
+      "ts": 1797810521,
+      "score": 7,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Show HN: I built an HTML tool that decodes HN comment history",
-      "url": "https://abixb.github.io/hindsight/",
-      "desc": "Hello HN,This place has been a blessing and a proving ground for my intellect (on most days) for the past ~9 years now, and I&#x27;ve been lurking here since before even signing up. This was the first",
+      "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+      "url": "https://github.com/vjeux/slean",
+      "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797813836,
-      "score": 29,
+      "ts": 1797804815,
+      "score": 67,
       "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "How the carrier snail carefully dresses itself",
-      "url": "https://news.umich.edu/fit-check-how-the-carrier-snail-carefully-dresses-itself/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797798527,
-      "score": 18,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "The Secret Pipe Saving Europe's Most Fairytale Lake",
-      "url": "https://practical.engineering/blog/2026/12/15/the-secret-pipe-saving-europes-most-fairytale-lake",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797660688,
-      "score": 65,
-      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -217,8 +243,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797646077,
-      "score": 89,
-      "category": "industry",
+      "score": 154,
+      "category": "tools",
       "tags": [
         "国际"
       ]
