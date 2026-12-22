@@ -1,16 +1,94 @@
 {
-  "updated": "2026-12-22 11:00 UTC",
-  "count": 19,
+  "updated": "2026-12-22 18:48 UTC",
+  "count": 16,
   "items": [
     {
-      "title": "Astra Refuses to Write Code",
-      "url": "https://news.ycombinator.com/item?id=51004152",
-      "desc": "This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through ",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "desc": "It seems like lots of people are cancelling personal subscriptions due to Claude&#x27;s anti-developer behavior.If more of Anthropic&#x27;s revenue comes from Enterprise consumption by API, though, it",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797932786,
-      "score": 11,
+      "ts": 1797963238,
+      "score": 30,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797962205,
+      "score": 114,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797960092,
+      "score": 340,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "You probably want to train your own decision model",
+      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797958400,
+      "score": 25,
       "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797955089,
+      "score": 661,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+      "url": "https://apollo.rokas.dev/",
+      "desc": "Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 1",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797948454,
+      "score": 43,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Does Software Architecture Still Matter When AI Writes All the Code",
+      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797933652,
+      "score": 54,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -22,21 +100,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797932174,
-      "score": 182,
+      "score": 1149,
       "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983",
-      "desc": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797924878,
-      "score": 396,
-      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -48,8 +113,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797924088,
-      "score": 390,
-      "category": "llm",
+      "score": 1007,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -61,20 +126,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797919514,
-      "score": 683,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "url": "https://github.com/day50-dev/unrefuse",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797910765,
-      "score": 83,
+      "score": 1516,
       "category": "tools",
       "tags": [
         "国际"
@@ -87,7 +139,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797906342,
-      "score": 483,
+      "score": 802,
       "category": "tools",
       "tags": [
         "国际"
@@ -100,7 +152,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797905896,
-      "score": 730,
+      "score": 1137,
       "category": "llm",
       "tags": [
         "国际"
@@ -113,59 +165,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797898179,
-      "score": 481,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "url": "https://twitter.com/littmath/status/2135122318204526837",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797897540,
-      "score": 580,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Apple Container (2025)",
-      "url": "https://github.com/apple/container",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797896562,
-      "score": 219,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797893771,
-      "score": 92,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "desc": "See also https:&#x2F;&#x2F;www.jonat.li&#x2F;writing&#x2F;share-your-traces",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797882757,
-      "score": 770,
+      "score": 690,
       "category": "industry",
       "tags": [
         "国际"
@@ -178,73 +178,34 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797881762,
-      "score": 1187,
+      "score": 1271,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "title": "26,435 numbers: how small a neural TTS can get",
+      "url": "https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797868202,
-      "score": 316,
-      "category": "tools",
+      "ts": 1797806953,
+      "score": 33,
+      "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-      "desc": "This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data.\nUnder MiFIR and the older M",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797843301,
-      "score": 187,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "From Modern Alchemy to a New Renaissance – MCC (1986) [pdf]",
-      "url": "https://bucket.colo.to/mcc.pdf",
+      "title": "Daniel64/lspf: Linux version of the IBM mainframe z/OS ISPF Dialogue Manager",
+      "url": "https://github.com/daniel64/lspf",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797810521,
-      "score": 7,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
-      "url": "https://github.com/vjeux/slean",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797804815,
-      "score": 67,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Vending-Bench 3",
-      "url": "https://andonlabs.com/evals/vending-bench-3",
-      "desc": "Hi HN!\nI&#x27;m Lukas from Andon Labs. We just posted Vending-Bench 3 where teams of AI agents run a vending enterprise, buying and selling machines and writing their own business software.Vending-Ben",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797646077,
-      "score": 154,
-      "category": "tools",
+      "ts": 1797722753,
+      "score": 13,
+      "category": "llm",
       "tags": [
         "国际"
       ]
