@@ -1,29 +1,120 @@
 {
-  "updated": "2026-12-22 18:48 UTC",
-  "count": 16,
+  "updated": "2026-12-23 00:10 UTC",
+  "count": 15,
   "items": [
     {
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "desc": "It seems like lots of people are cancelling personal subscriptions due to Claude&#x27;s anti-developer behavior.If more of Anthropic&#x27;s revenue comes from Enterprise consumption by API, though, it",
+      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
+      "url": "https://arxiv.org/abs/2612.03914",
+      "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797963238,
+      "ts": 1797979262,
+      "score": 11,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797979246,
       "score": 30,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
+      "url": "https://silkcompute.com/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797977535,
+      "score": 13,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797962205,
-      "score": 114,
+      "ts": 1797976953,
+      "score": 86,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Making AI represent knowledge more accurately using less space",
+      "url": "https://arxiv.org/abs/2612.32595",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797974414,
+      "score": 44,
       "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Anthropic's Crypto-Notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797969389,
+      "score": 136,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797968855,
+      "score": 195,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797967688,
+      "score": 304,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "desc": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders.“Claude” has be",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797962400,
+      "score": 258,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -35,8 +126,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797960092,
-      "score": 340,
-      "category": "llm",
+      "score": 614,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -48,8 +139,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797958400,
-      "score": 25,
-      "category": "industry",
+      "score": 150,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -61,47 +152,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797955089,
-      "score": 661,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
-      "url": "https://apollo.rokas.dev/",
-      "desc": "Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 1",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797948454,
-      "score": 43,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Does Software Architecture Still Matter When AI Writes All the Code",
-      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797933652,
-      "score": 54,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "desc": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797932174,
-      "score": 1149,
-      "category": "llm",
+      "score": 1238,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -113,7 +165,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797924088,
-      "score": 1007,
+      "score": 1254,
       "category": "tools",
       "tags": [
         "国际"
@@ -126,85 +178,20 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797919514,
-      "score": 1516,
+      "score": 1671,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "desc": "Ran this gist verbatim for my family tree: https:&#x2F;&#x2F;gist.github.com&#x2F;steveruizok&#x2F;9741dbc3726334adbc037f7316aa1914&quot;Opus 5.6&#x27;s safeguards stopped the response above&quot;",
+      "title": "Can an indoor antenna hear shooting stars?",
+      "url": "https://eirvane.com/meteores/en/",
+      "desc": "https:&#x2F;&#x2F;www.rtl-sdr.com&#x2F;detecting-the-geminids-meteor-shower...",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797906342,
-      "score": 802,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797905896,
-      "score": 1137,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797898179,
-      "score": 690,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "desc": "System card: https:&#x2F;&#x2F;assets.claude.com&#x2F;7996e9381a207d0a7254bfc3aa6d8a39cb...",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797881762,
-      "score": 1271,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "26,435 numbers: how small a neural TTS can get",
-      "url": "https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797806953,
-      "score": 33,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Daniel64/lspf: Linux version of the IBM mainframe z/OS ISPF Dialogue Manager",
-      "url": "https://github.com/daniel64/lspf",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797722753,
-      "score": 13,
+      "ts": 1797909424,
+      "score": 58,
       "category": "llm",
       "tags": [
         "国际"
