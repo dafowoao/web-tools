@@ -1,42 +1,68 @@
 {
-  "updated": "2026-12-23 00:10 UTC",
-  "count": 15,
+  "updated": "2026-12-23 11:11 UTC",
+  "count": 11,
   "items": [
     {
-      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
-      "url": "https://arxiv.org/abs/2612.03914",
-      "desc": "",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "desc": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct us",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797979262,
-      "score": 11,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "An update on OpenAI's approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797979246,
-      "score": 30,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
-      "url": "https://silkcompute.com/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797977535,
-      "score": 13,
+      "ts": 1798016265,
+      "score": 93,
       "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "desc": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798013228,
+      "score": 228,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
+      "url": "https://github.com/otthe/elda",
+      "desc": "Hello HN!For the past week I&#x27;ve been working on Elda, a small Erlang dialect with a cleaner syntax: fewer separators, fewer keywords, and operators that work as in most languages. It compiles to ",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798009993,
+      "score": 30,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798008037,
+      "score": 149,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "desc": "On December 8, the page said:&gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.https:&#x2F;&#x2F",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797985683,
+      "score": 550,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -48,21 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797976953,
-      "score": 86,
+      "score": 341,
       "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Making AI represent knowledge more accurately using less space",
-      "url": "https://arxiv.org/abs/2612.32595",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797974414,
-      "score": 44,
-      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -74,8 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797969389,
-      "score": 136,
-      "category": "llm",
+      "score": 203,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -87,60 +100,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797968855,
-      "score": 195,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "I do not consent to be governed by AI corporations",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797967688,
-      "score": 304,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Anthropic is speedrunning the \"trust\" problem",
-      "url": "https://news.ycombinator.com/item?id=51010557",
-      "desc": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders.“Claude” has be",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797962400,
-      "score": 258,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797960092,
-      "score": 614,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "You probably want to train your own decision model",
-      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797958400,
-      "score": 150,
-      "category": "tools",
+      "score": 431,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -152,20 +113,20 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797955089,
-      "score": 1238,
-      "category": "tools",
+      "score": 1511,
+      "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "desc": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.With the recent guardrails changes, I no longer trust the model to write secure code.Where did ",
+      "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
+      "url": "https://random.earth/",
+      "desc": "I originally built this in 2020 and have recently given it a complete overhaul.You can spin the globe and land somewhere random, or narrow things down to a particular country or category - ranging fro",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797924088,
-      "score": 1254,
+      "ts": 1797954787,
+      "score": 27,
       "category": "tools",
       "tags": [
         "国际"
@@ -178,21 +139,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797919514,
-      "score": 1671,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Can an indoor antenna hear shooting stars?",
-      "url": "https://eirvane.com/meteores/en/",
-      "desc": "https:&#x2F;&#x2F;www.rtl-sdr.com&#x2F;detecting-the-geminids-meteor-shower...",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797909424,
-      "score": 58,
-      "category": "llm",
+      "score": 1711,
+      "category": "industry",
       "tags": [
         "国际"
       ]
