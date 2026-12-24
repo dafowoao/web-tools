@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-24 15:26 UTC",
-  "count": 9,
+  "updated": "2026-12-24 21:02 UTC",
+  "count": 10,
   "items": [
     {
-      "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "title": "Oracle's cloud division faces 100-hour weeks,pay complaints and departures",
+      "url": "https://www.businessinsider.com/leaked-memo-shows-oracles-flagship-cloud-units-new-priorities-2021-7",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798124151,
-      "score": 6,
+      "ts": 1798143497,
+      "score": 10,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "OpenAI has banned composing music in Codex",
-      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798116471,
-      "score": 155,
-      "category": "llm",
+      "ts": 1798142533,
+      "score": 88,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -35,72 +35,59 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798111989,
-      "score": 502,
+      "score": 966,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "url": "https://news.ycombinator.com/item?id=51031812",
-      "desc": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.We&#x27;ve opened numerous support tickets and received zero response or explanation",
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "url": "https://wikimile.com/",
+      "desc": "Hey HN! I&#x27;ve been working for the past 2 months on Wikimile. It takes  Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk ",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798076308,
-      "score": 208,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "The Tragedy of WebRTC",
-      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798063942,
-      "score": 151,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798055785,
-      "score": 197,
+      "ts": 1798098677,
+      "score": 24,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798048010,
-      "score": 468,
+      "ts": 1798084691,
+      "score": 56,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798053465,
+      "score": 509,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "desc": "",
+      "title": "Ask HN: Anyone here run A/B tests in physical stores?",
+      "url": "https://news.ycombinator.com/item?id=51018893",
+      "desc": "I worked a lot on A&#x2F;B tests for websites at my last job, where you mostly just split the visitors into two groups and compare them.I&#x27;m trying to understand how people do this in physical sto",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798029309,
-      "score": 115,
+      "ts": 1798004939,
+      "score": 20,
       "category": "industry",
       "tags": [
         "国际"
@@ -113,8 +100,34 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797989121,
-      "score": 42,
+      "score": 85,
       "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "White-tailed deer glow under UV light, generating photoluminescence",
+      "url": "https://news.uga.edu/glowing-deer/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797960452,
+      "score": 47,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "desc": "Author here. This is a tidied-up GiST of a comment thread on another article: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354I apologise for the appearance of self-promotion. I chose a Gi",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1797865191,
+      "score": 264,
+      "category": "llm",
       "tags": [
         "国际"
       ]
