@@ -1,7 +1,20 @@
 {
-  "updated": "2026-12-23 23:57 UTC",
-  "count": 11,
+  "updated": "2026-12-24 05:36 UTC",
+  "count": 9,
   "items": [
+    {
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "desc": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.We&#x27;ve opened numerous support tickets and received zero response or explanation",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798076308,
+      "score": 81,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
     {
       "title": "Ono-Sendai Model 7",
       "url": "https://runbeyondreality.com/",
@@ -9,8 +22,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798067166,
-      "score": 11,
-      "category": "llm",
+      "score": 48,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -22,8 +35,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798063942,
-      "score": 18,
-      "category": "industry",
+      "score": 92,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -35,33 +48,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798058958,
-      "score": 132,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798058504,
-      "score": 7,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "UK Judiciary Shares AI Prompts for Litigants in Person",
-      "url": "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798057929,
-      "score": 15,
+      "score": 247,
       "category": "llm",
       "tags": [
         "国际"
@@ -74,21 +61,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798055785,
-      "score": 96,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "desc": "Today I have been doing a fun, Christmas-themed mini CTF:  https:&#x2F;&#x2F;rootkit.zone&#x2F;challenges&#x2F;Separately, I have Daybreak Blue access, and thought I&#x27;d test to see if the Anthropi",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798053981,
-      "score": 322,
-      "category": "llm",
+      "score": 143,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -100,8 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798048010,
-      "score": 308,
-      "category": "tools",
+      "score": 393,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -113,8 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798034419,
-      "score": 295,
-      "category": "llm",
+      "score": 320,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -126,21 +100,21 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798033404,
-      "score": 293,
-      "category": "llm",
+      "score": 315,
+      "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
-      "url": "https://github.com/manurueda/dardo",
-      "desc": "Dardo is an open-source Mac agent that you control by talking. Speech recognition runs on a local model; the thinking is done by your Claude or ChatGPT plan, an API key, or your own model.It is an ind",
+      "title": "Deterministic GPU training and inference with integers instead of floats",
+      "url": "https://github.com/dj-haley/nocklayer",
+      "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1797965072,
-      "score": 59,
-      "category": "tools",
+      "ts": 1797951702,
+      "score": 36,
+      "category": "llm",
       "tags": [
         "国际"
       ]
