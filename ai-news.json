@@ -1,15 +1,67 @@
 {
-  "updated": "2026-12-25 04:49 UTC",
+  "updated": "2026-12-25 15:29 UTC",
   "count": 10,
   "items": [
     {
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "url": "https://github.com/cl3m/swift-native",
+      "desc": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native&#x27;s renderer, with Hot reload.Inspired from Blood Native, built by Claude Code. Not sure if it is worth it ",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798207349,
+      "score": 17,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "The Grug Brained Developer",
+      "url": "https://grugbrain.dev/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798149526,
-      "score": 225,
+      "ts": 1798205744,
+      "score": 224,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+      "url": "https://news.ycombinator.com/item?id=51048950",
+      "desc": "I have several hobby projects dating back few years ago in 2012. I didn&#x27;t log in for few years I would say that&#x27;s my fault but today, to my surprise, all my repositories were deleted and the",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798202823,
+      "score": 23,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798202162,
+      "score": 35,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "url": "https://pixelart.studio/",
+      "desc": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model.The AI is instructed to label the game and check if the game is a clone and mark it. Clones",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798198471,
+      "score": 58,
       "category": "industry",
       "tags": [
         "国际"
@@ -22,21 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798148551,
-      "score": 205,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798142533,
-      "score": 469,
-      "category": "industry",
+      "score": 390,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -48,21 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798111989,
-      "score": 1132,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-      "url": "https://wikimile.com/",
-      "desc": "Hey HN! I&#x27;ve been working for the past 2 months on Wikimile. It takes  Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk ",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798098677,
-      "score": 62,
-      "category": "tools",
+      "score": 1244,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -74,8 +100,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798084691,
-      "score": 141,
-      "category": "tools",
+      "score": 214,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -87,34 +113,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798053465,
-      "score": 1238,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: Anyone here run A/B tests in physical stores?",
-      "url": "https://news.ycombinator.com/item?id=51018893",
-      "desc": "I worked a lot on A&#x2F;B tests for websites at my last job, where you mostly just split the visitors into two groups and compare them.I&#x27;m trying to understand how people do this in physical sto",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798004939,
-      "score": 58,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Community Sans: an average of crowdsourced handwriting",
-      "url": "https://communitysans.com/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797989121,
-      "score": 96,
-      "category": "tools",
+      "score": 1785,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -126,7 +126,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797865191,
-      "score": 849,
+      "score": 1290,
       "category": "industry",
       "tags": [
         "国际"
