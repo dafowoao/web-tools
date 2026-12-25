@@ -1,16 +1,29 @@
 {
-  "updated": "2026-12-24 21:02 UTC",
+  "updated": "2026-12-25 04:49 UTC",
   "count": 10,
   "items": [
     {
-      "title": "Oracle's cloud division faces 100-hour weeks,pay complaints and departures",
-      "url": "https://www.businessinsider.com/leaked-memo-shows-oracles-flagship-cloud-units-new-priorities-2021-7",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798143497,
-      "score": 10,
-      "category": "tools",
+      "ts": 1798149526,
+      "score": 225,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798148551,
+      "score": 205,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -22,7 +35,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798142533,
-      "score": 88,
+      "score": 469,
       "category": "industry",
       "tags": [
         "国际"
@@ -35,7 +48,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798111989,
-      "score": 966,
+      "score": 1132,
       "category": "tools",
       "tags": [
         "国际"
@@ -48,8 +61,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798098677,
-      "score": 24,
-      "category": "industry",
+      "score": 62,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -61,8 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798084691,
-      "score": 56,
-      "category": "llm",
+      "score": 141,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -74,8 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798053465,
-      "score": 509,
-      "category": "industry",
+      "score": 1238,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -87,8 +100,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798004939,
-      "score": 20,
-      "category": "industry",
+      "score": 58,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -100,20 +113,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797989121,
-      "score": 85,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "White-tailed deer glow under UV light, generating photoluminescence",
-      "url": "https://news.uga.edu/glowing-deer/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797960452,
-      "score": 47,
+      "score": 96,
       "category": "tools",
       "tags": [
         "国际"
@@ -126,8 +126,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1797865191,
-      "score": 264,
-      "category": "llm",
+      "score": 849,
+      "category": "industry",
       "tags": [
         "国际"
       ]
