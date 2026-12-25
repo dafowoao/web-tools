@@ -1,107 +1,81 @@
 {
-  "updated": "2026-12-25 15:29 UTC",
-  "count": 10,
+  "updated": "2026-12-25 21:07 UTC",
+  "count": 7,
   "items": [
     {
-      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-      "url": "https://github.com/cl3m/swift-native",
-      "desc": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native&#x27;s renderer, with Hot reload.Inspired from Blood Native, built by Claude Code. Not sure if it is worth it ",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798207349,
-      "score": 17,
+      "ts": 1798228711,
+      "score": 67,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "desc": "https:&#x2F;&#x2F;www.space.com&#x2F;space-exploration&#x2F;international-space-...",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798223539,
+      "score": 29,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "The Grug Brained Developer",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798220119,
+      "score": 20,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "url": "https://rejigged.app/",
+      "desc": "I&#x27;m a software engineer and (naturally) a huge LEGO fan. I&#x27;ve 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it&#x27;s a perfect chall",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798217368,
+      "score": 44,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "desc": "Just read through Anthropic’s privacy policyhttps:&#x2F;&#x2F;www.anthropic.com&#x2F;legal&#x2F;privacySection 10 says about my inputs and outputs:\nTo improve the Services and conduct research (exclud",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798212861,
+      "score": 205,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "The Grug Brained Developer (2022)",
       "url": "https://grugbrain.dev/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798205744,
-      "score": 224,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
-      "url": "https://news.ycombinator.com/item?id=51048950",
-      "desc": "I have several hobby projects dating back few years ago in 2012. I didn&#x27;t log in for few years I would say that&#x27;s my fault but today, to my surprise, all my repositories were deleted and the",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798202823,
-      "score": 23,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798202162,
-      "score": 35,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "url": "https://pixelart.studio/",
-      "desc": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model.The AI is instructed to label the game and check if the game is a clone and mark it. Clones",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798198471,
-      "score": 58,
+      "score": 504,
       "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798148551,
-      "score": 390,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798111989,
-      "score": 1244,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798084691,
-      "score": 214,
-      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -113,21 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798053465,
-      "score": 1785,
+      "score": 1885,
       "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Getting Started with Open Models",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "desc": "Author here. This is a tidied-up GiST of a comment thread on another article: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354I apologise for the appearance of self-promotion. I chose a Gi",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1797865191,
-      "score": 1290,
-      "category": "industry",
       "tags": [
         "国际"
       ]
