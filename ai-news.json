@@ -1,7 +1,72 @@
 {
-  "updated": "2026-12-25 21:07 UTC",
-  "count": 7,
+  "updated": "2026-12-26 04:46 UTC",
+  "count": 12,
   "items": [
+    {
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798250121,
+      "score": 77,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Bash is the only tool a coding agent needs",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798244710,
+      "score": 89,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798244397,
+      "score": 27,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798240627,
+      "score": 142,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798230419,
+      "score": 144,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
     {
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
       "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
@@ -9,8 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798228711,
-      "score": 67,
-      "category": "industry",
+      "score": 271,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -22,8 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798223539,
-      "score": 29,
-      "category": "llm",
+      "score": 146,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -35,7 +100,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798220119,
-      "score": 20,
+      "score": 57,
       "category": "llm",
       "tags": [
         "国际"
@@ -48,8 +113,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798217368,
-      "score": 44,
-      "category": "tools",
+      "score": 77,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -61,8 +126,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798212861,
-      "score": 205,
-      "category": "llm",
+      "score": 278,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -74,8 +139,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798205744,
-      "score": 504,
-      "category": "industry",
+      "score": 608,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -87,8 +152,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798053465,
-      "score": 1885,
-      "category": "llm",
+      "score": 1905,
+      "category": "industry",
       "tags": [
         "国际"
       ]
