@@ -1,7 +1,59 @@
 {
-  "updated": "2026-12-26 19:56 UTC",
-  "count": 10,
+  "updated": "2026-12-26 23:26 UTC",
+  "count": 12,
   "items": [
+    {
+      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+      "url": "https://news.ycombinator.com/item?id=51067587",
+      "desc": "Thread for 2026: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46385197Thread for 2025: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=42509408Thread for 2024: https:&#x2F;&#x2F;news.ycombi",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798324318,
+      "score": 9,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: Is your 3D printer worth the time and money for you?",
+      "url": "https://news.ycombinator.com/item?id=51067585",
+      "desc": "How are you using your 3D printer?\nDo you design random stuff and print them or download open source designs and use them?\nCan I use any AI tools to design the prints?I am thinking to get one for my 6",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798324305,
+      "score": 10,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+      "url": "https://github.com/RavenscarAI/WholeChip",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798318987,
+      "score": 14,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
+      "url": "https://news.ycombinator.com/item?id=51066065",
+      "desc": "Why do capitalist societies appear to be doing so little to prepare for the possibility of mass unemployment due to AI?Maybe this is actually a rational strategy? By waiting to see what happens, gover",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798316046,
+      "score": 21,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
     {
       "title": "Proxmox VE flaw lets container console users run commands as root on the host",
       "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
@@ -9,21 +61,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798306531,
-      "score": 71,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "desc": "Just scanning the front-page this morning, and it&#x27;s a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...What is the solution for the solo hacker out",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798305839,
-      "score": 51,
-      "category": "industry",
+      "score": 127,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -35,8 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798303337,
-      "score": 153,
-      "category": "llm",
+      "score": 262,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -48,7 +87,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798301959,
-      "score": 446,
+      "score": 678,
       "category": "tools",
       "tags": [
         "国际"
@@ -61,8 +100,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798297846,
-      "score": 783,
-      "category": "tools",
+      "score": 1157,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -74,8 +113,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798293894,
-      "score": 129,
-      "category": "llm",
+      "score": 159,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -87,8 +126,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798266069,
-      "score": 140,
-      "category": "tools",
+      "score": 171,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -100,21 +139,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798265268,
-      "score": 86,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Building a Private AI Homelab",
-      "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798227989,
-      "score": 51,
-      "category": "tools",
+      "score": 139,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -126,8 +152,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798226636,
-      "score": 41,
-      "category": "llm",
+      "score": 93,
+      "category": "tools",
       "tags": [
         "国际"
       ]
