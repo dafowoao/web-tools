@@ -1,54 +1,54 @@
 {
-  "updated": "2026-12-26 04:46 UTC",
-  "count": 12,
+  "updated": "2026-12-26 14:41 UTC",
+  "count": 10,
   "items": [
     {
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Ask HN: Why are phone networks not compromised yet?",
+      "url": "https://news.ycombinator.com/item?id=51061126",
+      "desc": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe &#x2F; how haven&#x27;t we heard of any major incide",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798293894,
+      "score": 18,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798250121,
-      "score": 77,
+      "ts": 1798292936,
+      "score": 21,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Bash is the only tool a coding agent needs",
-      "url": "https://ytimesy.com/blog/bash-only",
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798244710,
-      "score": 89,
+      "ts": 1798290359,
+      "score": 92,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Hardening Neural Networks for Space",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798244397,
-      "score": 27,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798240627,
-      "score": 142,
+      "ts": 1798266069,
+      "score": 119,
       "category": "industry",
       "tags": [
         "国际"
@@ -61,8 +61,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798230419,
-      "score": 144,
-      "category": "industry",
+      "score": 206,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -74,8 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798228711,
-      "score": 271,
-      "category": "tools",
+      "score": 422,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -87,33 +87,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798223539,
-      "score": 146,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798220119,
-      "score": 57,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-      "url": "https://rejigged.app/",
-      "desc": "I&#x27;m a software engineer and (naturally) a huge LEGO fan. I&#x27;ve 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it&#x27;s a perfect chall",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798217368,
-      "score": 77,
+      "score": 195,
       "category": "industry",
       "tags": [
         "国际"
@@ -126,7 +100,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798212861,
-      "score": 278,
+      "score": 334,
       "category": "industry",
       "tags": [
         "国际"
@@ -139,7 +113,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798205744,
-      "score": 608,
+      "score": 703,
       "category": "llm",
       "tags": [
         "国际"
@@ -152,8 +126,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798053465,
-      "score": 1905,
-      "category": "industry",
+      "score": 1978,
+      "category": "llm",
       "tags": [
         "国际"
       ]
