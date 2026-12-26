@@ -1,7 +1,72 @@
 {
-  "updated": "2026-12-26 14:41 UTC",
+  "updated": "2026-12-26 19:56 UTC",
   "count": 10,
   "items": [
+    {
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798306531,
+      "score": 71,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "desc": "Just scanning the front-page this morning, and it&#x27;s a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...What is the solution for the solo hacker out",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798305839,
+      "score": 51,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "desc": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of wh",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798303337,
+      "score": 153,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798301959,
+      "score": 446,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "desc": "We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually i",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798297846,
+      "score": 783,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
     {
       "title": "Ask HN: Why are phone networks not compromised yet?",
       "url": "https://news.ycombinator.com/item?id=51061126",
@@ -9,34 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798293894,
-      "score": 18,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798292936,
-      "score": 21,
+      "score": 129,
       "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Lost our home in Georgia to eminent domain for a data center",
-      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798290359,
-      "score": 92,
-      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -48,85 +87,46 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798266069,
-      "score": 119,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798230419,
-      "score": 206,
+      "score": 140,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798228711,
-      "score": 422,
-      "category": "industry",
+      "ts": 1798265268,
+      "score": 86,
+      "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "desc": "https:&#x2F;&#x2F;www.space.com&#x2F;space-exploration&#x2F;international-space-...",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798223539,
-      "score": 195,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "desc": "Just read through Anthropic’s privacy policyhttps:&#x2F;&#x2F;www.anthropic.com&#x2F;legal&#x2F;privacySection 10 says about my inputs and outputs:\nTo improve the Services and conduct research (exclud",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798212861,
-      "score": 334,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "The Grug Brained Developer (2022)",
-      "url": "https://grugbrain.dev/",
+      "title": "Building a Private AI Homelab",
+      "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798205744,
-      "score": 703,
-      "category": "llm",
+      "ts": 1798227989,
+      "score": 51,
+      "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "title": "CosyAI: Cooperative Self-Hosting",
+      "url": "https://cosyai.org/cooperative-self-hosting/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798053465,
-      "score": 1978,
+      "ts": 1798226636,
+      "score": 41,
       "category": "llm",
       "tags": [
         "国际"
