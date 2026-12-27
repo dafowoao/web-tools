@@ -1,55 +1,29 @@
 {
-  "updated": "2026-12-26 23:26 UTC",
-  "count": 12,
+  "updated": "2026-12-27 04:33 UTC",
+  "count": 7,
   "items": [
     {
-      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
-      "url": "https://news.ycombinator.com/item?id=51067587",
-      "desc": "Thread for 2026: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46385197Thread for 2025: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=42509408Thread for 2024: https:&#x2F;&#x2F;news.ycombi",
+      "title": "Ask HN: How Would AI Smell?",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "desc": "If we&#x27;re trying to achieve omnimodal ASI, how would it know what smells are in a room?Would a future model have an &quot;e-nose&quot; device? Are there any people who are working on this type of ",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798324318,
-      "score": 9,
-      "category": "industry",
+      "ts": 1798339706,
+      "score": 33,
+      "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Ask HN: Is your 3D printer worth the time and money for you?",
+      "title": "Ask HN: Is your 3D printer worth the time and money?",
       "url": "https://news.ycombinator.com/item?id=51067585",
       "desc": "How are you using your 3D printer?\nDo you design random stuff and print them or download open source designs and use them?\nCan I use any AI tools to design the prints?I am thinking to get one for my 6",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798324305,
-      "score": 10,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
-      "url": "https://github.com/RavenscarAI/WholeChip",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798318987,
-      "score": 14,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
-      "url": "https://news.ycombinator.com/item?id=51066065",
-      "desc": "Why do capitalist societies appear to be doing so little to prepare for the possibility of mass unemployment due to AI?Maybe this is actually a rational strategy? By waiting to see what happens, gover",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798316046,
-      "score": 21,
-      "category": "industry",
+      "score": 33,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -61,21 +35,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798306531,
-      "score": 127,
+      "score": 163,
       "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: What is with the whole stop reading code posts?",
-      "url": "https://news.ycombinator.com/item?id=51063238",
-      "desc": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of wh",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798303337,
-      "score": 262,
-      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -87,8 +48,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798301959,
-      "score": 678,
-      "category": "tools",
+      "score": 866,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -100,34 +61,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798297846,
-      "score": 1157,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: Why are phone networks not compromised yet?",
-      "url": "https://news.ycombinator.com/item?id=51061126",
-      "desc": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe &#x2F; how haven&#x27;t we heard of any major incide",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798293894,
-      "score": 159,
+      "score": 1471,
       "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798266069,
-      "score": 171,
-      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -139,7 +74,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798265268,
-      "score": 139,
+      "score": 196,
       "category": "industry",
       "tags": [
         "国际"
@@ -152,7 +87,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798226636,
-      "score": 93,
+      "score": 134,
       "category": "tools",
       "tags": [
         "国际"
