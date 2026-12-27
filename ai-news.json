@@ -1,29 +1,55 @@
 {
-  "updated": "2026-12-27 04:33 UTC",
-  "count": 7,
+  "updated": "2026-12-27 15:05 UTC",
+  "count": 9,
   "items": [
     {
-      "title": "Ask HN: How Would AI Smell?",
-      "url": "https://news.ycombinator.com/item?id=51069669",
-      "desc": "If we&#x27;re trying to achieve omnimodal ASI, how would it know what smells are in a room?Would a future model have an &quot;e-nose&quot; device? Are there any people who are working on this type of ",
+      "title": "Ask HN: What software is made by humans?",
+      "url": "https://news.ycombinator.com/item?id=51073954",
+      "desc": "I can&#x27;t find a list of software made entirely without the help of AI. All I can find are lists of software that doesn&#x27;t integrate AI features, but when you check their github, they have AGEN",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798339706,
-      "score": 33,
+      "ts": 1798380495,
+      "score": 23,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Ask HN: Is your 3D printer worth the time and money?",
-      "url": "https://news.ycombinator.com/item?id=51067585",
-      "desc": "How are you using your 3D printer?\nDo you design random stuff and print them or download open source designs and use them?\nCan I use any AI tools to design the prints?I am thinking to get one for my 6",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798324305,
-      "score": 33,
+      "ts": 1798378164,
+      "score": 4,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798362999,
+      "score": 271,
       "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798346760,
+      "score": 90,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -35,8 +61,21 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798306531,
-      "score": 163,
-      "category": "llm",
+      "score": 210,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Neural nets, fluids and splats on a 1988 console [video]",
+      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798304075,
+      "score": 11,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -48,21 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798301959,
-      "score": 866,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "url": "https://news.ycombinator.com/item?id=51061881",
-      "desc": "We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually i",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798297846,
-      "score": 1471,
-      "category": "industry",
+      "score": 1109,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -74,20 +100,20 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798265268,
-      "score": 196,
+      "score": 252,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "CosyAI: Cooperative Self-Hosting",
-      "url": "https://cosyai.org/cooperative-self-hosting/",
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "url": "https://github.com/LewisOrton/tailremote",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798226636,
-      "score": 134,
+      "ts": 1798115274,
+      "score": 16,
       "category": "tools",
       "tags": [
         "国际"
