@@ -1,28 +1,67 @@
 {
-  "updated": "2026-12-28 04:57 UTC",
-  "count": 10,
+  "updated": "2026-12-28 18:37 UTC",
+  "count": 7,
   "items": [
     {
-      "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
-      "url": "https://xxcancel.com/mgrczyk/status/2136614860826067238",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798430196,
-      "score": 27,
+      "ts": 1798481180,
+      "score": 11,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: What's your optimistic take on software engineering going forward?",
+      "url": "https://news.ycombinator.com/item?id=51088098",
+      "desc": "There&#x27;s no shortage of doomerismm about software engineering as a profession and given recent advances in AI, it&#x27;s easy to imagine the most negative scenario of the job being automated away.",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798468245,
+      "score": 24,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Show HN: Multiplayer ADE for Teams Alignment",
-      "url": "https://chord.xerus.ai",
-      "desc": "I recently built Chord [https:&#x2F;&#x2F;chord.xerus.ai&#x2F;], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate i",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798428214,
-      "score": 6,
+      "ts": 1798461581,
+      "score": 337,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798461377,
+      "score": 1180,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "desc": "https:&#x2F;&#x2F;www.reuters.com&#x2F;live&#x2F;live-trump-says-us-has-launched...https:&#x2F;&#x2F;www.nytimes.com&#x2F;live&#x2F;2026&#x2F;12&#x2F;28&#x2F;world&#x2F;cuba-us-strike...https:&#x2F;&#",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798443571,
+      "score": 438,
       "category": "tools",
       "tags": [
         "国际"
@@ -35,98 +74,20 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798425135,
-      "score": 516,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "url": "https://echo.ls/smb1-ace/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798417273,
-      "score": 56,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798417176,
-      "score": 75,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798399729,
-      "score": 209,
+      "score": 2346,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title": "Neural nets, fluids and splats on a 1988 console [video]",
+      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798378164,
-      "score": 378,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "He was one of the world’s most wanted men, so he bought a west African country",
-      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-      "desc": "https:&#x2F;&#x2F;www.economist.com&#x2F;interactive&#x2F;1843&#x2F;2026&#x2F;09&#x2F;18&#x2F;cocain...",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798368526,
-      "score": 329,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
-      "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798294137,
-      "score": 15,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798115274,
-      "score": 138,
+      "ts": 1798304075,
+      "score": 41,
       "category": "tools",
       "tags": [
         "国际"
