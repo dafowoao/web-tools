@@ -1,7 +1,72 @@
 {
-  "updated": "2026-12-27 20:23 UTC",
+  "updated": "2026-12-28 04:57 UTC",
   "count": 10,
   "items": [
+    {
+      "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
+      "url": "https://xxcancel.com/mgrczyk/status/2136614860826067238",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798430196,
+      "score": 27,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: Multiplayer ADE for Teams Alignment",
+      "url": "https://chord.xerus.ai",
+      "desc": "I recently built Chord [https:&#x2F;&#x2F;chord.xerus.ai&#x2F;], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate i",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798428214,
+      "score": 6,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798425135,
+      "score": 516,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798417273,
+      "score": 56,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798417176,
+      "score": 75,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
     {
       "title": "AI debt insurance cost surges to record level",
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
@@ -9,34 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798399729,
-      "score": 22,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Things AI won't do in 2027",
-      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798399139,
-      "score": 61,
+      "score": 209,
       "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798383667,
-      "score": 144,
-      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -48,7 +87,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798378164,
-      "score": 274,
+      "score": 378,
       "category": "tools",
       "tags": [
         "国际"
@@ -61,60 +100,21 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798368526,
-      "score": 227,
+      "score": 329,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
+      "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+      "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798362999,
-      "score": 440,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798346760,
-      "score": 132,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Neural nets, fluids and splats on a 1988 console [video]",
-      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798304075,
-      "score": 29,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798301959,
-      "score": 1154,
-      "category": "llm",
+      "ts": 1798294137,
+      "score": 15,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -126,8 +126,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798115274,
-      "score": 87,
-      "category": "industry",
+      "score": 138,
+      "category": "tools",
       "tags": [
         "国际"
       ]
