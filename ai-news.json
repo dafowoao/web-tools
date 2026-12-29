@@ -1,7 +1,46 @@
 {
-  "updated": "2026-12-29 02:46 UTC",
-  "count": 12,
+  "updated": "2026-12-29 12:01 UTC",
+  "count": 9,
   "items": [
+    {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798544266,
+      "score": 42,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798542773,
+      "score": 26,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798517601,
+      "score": 369,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
     {
       "title": "Removing a fraud prevention test from Claude",
       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
@@ -9,47 +48,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798507133,
-      "score": 89,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "American companies must protect 'open-weight' AI from regulatory capture",
-      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798501125,
-      "score": 31,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Fraude – Anthropic Wall of Shame",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798490397,
-      "score": 419,
+      "score": 765,
       "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
-      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798490364,
-      "score": 116,
-      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -61,8 +61,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798490216,
-      "score": 726,
-      "category": "llm",
+      "score": 998,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -74,8 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798490167,
-      "score": 1290,
-      "category": "industry",
+      "score": 1794,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -87,21 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798488985,
-      "score": 642,
+      "score": 857,
       "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
-      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798488936,
-      "score": 33,
-      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -113,46 +100,20 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798486772,
-      "score": 315,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798461377,
-      "score": 1864,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "US launches airstrikes on Cuba",
-      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-      "desc": "https:&#x2F;&#x2F;www.reuters.com&#x2F;live&#x2F;live-trump-says-us-has-launched...https:&#x2F;&#x2F;www.nytimes.com&#x2F;live&#x2F;2026&#x2F;12&#x2F;28&#x2F;world&#x2F;cuba-us-strike...https:&#x2F;&#",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798443571,
-      "score": 915,
+      "score": 493,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Biology won't fall to AI the way math did",
-      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+      "title": "Sinclair's Mysterious Japanese Laptop",
+      "url": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798314568,
-      "score": 128,
+      "ts": 1798461684,
+      "score": 32,
       "category": "tools",
       "tags": [
         "国际"
