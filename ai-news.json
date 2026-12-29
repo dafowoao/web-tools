@@ -1,120 +1,120 @@
 {
-  "updated": "2026-12-29 12:01 UTC",
+  "updated": "2026-12-29 22:00 UTC",
   "count": 9,
   "items": [
     {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "desc": "",
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "desc": "For example one I came across that I found really great is called The Machinery of LifeIt basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 ",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798544266,
-      "score": 42,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798542773,
-      "score": 26,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Every \"rogue AI\" incident was prompted to go rogue",
-      "url": "https://emeraldbook.org/news/dec-2526-2/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798517601,
-      "score": 369,
+      "ts": 1798577458,
+      "score": 49,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "title": "Why Anthropic is a bad company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798507133,
-      "score": 765,
+      "ts": 1798569308,
+      "score": 522,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798490216,
-      "score": 998,
+      "ts": 1798559109,
+      "score": 382,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Time to DeClaude",
-      "url": "https://de-claude.net/",
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798490167,
-      "score": 1794,
-      "category": "tools",
+      "ts": 1798557527,
+      "score": 174,
+      "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "desc": "",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
+      "desc": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two ",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798488985,
-      "score": 857,
+      "ts": 1798554896,
+      "score": 203,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798486772,
-      "score": 493,
+      "ts": 1798554414,
+      "score": 861,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Sinclair's Mysterious Japanese Laptop",
-      "url": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "desc": "https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;technology&#x2F;google-attacke...",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798553795,
+      "score": 1370,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "url": "https://melb.now/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798461684,
-      "score": 32,
+      "ts": 1798521137,
+      "score": 23,
       "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+      "url": "https://omalled.com/projects/apps/uncraq/",
+      "desc": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798504099,
+      "score": 13,
+      "category": "llm",
       "tags": [
         "国际"
       ]
