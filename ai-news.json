@@ -1,42 +1,120 @@
 {
-  "updated": "2026-12-28 18:37 UTC",
-  "count": 7,
+  "updated": "2026-12-29 02:46 UTC",
+  "count": 12,
   "items": [
     {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798481180,
-      "score": 11,
-      "category": "tools",
+      "ts": 1798507133,
+      "score": 89,
+      "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Ask HN: What's your optimistic take on software engineering going forward?",
-      "url": "https://news.ycombinator.com/item?id=51088098",
-      "desc": "There&#x27;s no shortage of doomerismm about software engineering as a profession and given recent advances in AI, it&#x27;s easy to imagine the most negative scenario of the job being automated away.",
+      "title": "American companies must protect 'open-weight' AI from regulatory capture",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+      "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798468245,
-      "score": 24,
+      "ts": 1798501125,
+      "score": 31,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798490397,
+      "score": 419,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "SomebodyGPT – Humans Replace AI",
-      "url": "https://somebodygpt.com/",
+      "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
+      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798461581,
-      "score": 337,
+      "ts": 1798490364,
+      "score": 116,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798490216,
+      "score": 726,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798490167,
+      "score": 1290,
       "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798488985,
+      "score": 642,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798488936,
+      "score": 33,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798486772,
+      "score": 315,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -48,8 +126,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798461377,
-      "score": 1180,
-      "category": "tools",
+      "score": 1864,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -61,33 +139,20 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798443571,
-      "score": 438,
+      "score": 915,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "title": "Biology won't fall to AI the way math did",
+      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798425135,
-      "score": 2346,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Neural nets, fluids and splats on a 1988 console [video]",
-      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798304075,
-      "score": 41,
+      "ts": 1798314568,
+      "score": 128,
       "category": "tools",
       "tags": [
         "国际"
