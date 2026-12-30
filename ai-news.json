@@ -1,16 +1,107 @@
 {
-  "updated": "2026-12-30 15:47 UTC",
+  "updated": "2026-12-30 21:49 UTC",
   "count": 12,
   "items": [
     {
-      "title": "Claude is refusing to do a ton of math now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
+      "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798632602,
-      "score": 32,
+      "ts": 1798662051,
+      "score": 20,
       "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Nobody asked for this AI future",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798661645,
+      "score": 86,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798658195,
+      "score": 35,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ooops they did it again [video]",
+      "url": "https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798655283,
+      "score": 15,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "desc": "https:&#x2F;&#x2F;archive.ph&#x2F;G6gAj, https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;30&#x2F;technology&#x2F;ai-...https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;med",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798654174,
+      "score": 344,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798649414,
+      "score": 709,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798648709,
+      "score": 500,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798648475,
+      "score": 275,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -22,99 +113,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798612519,
-      "score": 218,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798605567,
-      "score": 970,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "desc": "For example one I came across that I found really great is called The Machinery of LifeIt basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 ",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798577458,
-      "score": 709,
+      "score": 303,
       "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798559109,
-      "score": 570,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-      "url": "https://john-leitch.github.io/win31.html",
-      "desc": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean.This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, seria",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798557386,
-      "score": 247,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "desc": "https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;technology&#x2F;google-attacke...",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798553795,
-      "score": 1719,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
-      "desc": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798543835,
-      "score": 165,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "An image diffusion model inside a font",
-      "url": "https://glyphs.maxbridgland.com/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798524421,
-      "score": 53,
-      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -126,8 +126,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798492322,
-      "score": 268,
-      "category": "industry",
+      "score": 377,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -139,20 +139,20 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798476260,
-      "score": 743,
-      "category": "llm",
+      "score": 1042,
+      "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "title": "A rare portrait of the newsroom on the night the Titanic sank",
       "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-      "desc": "",
+      "desc": "https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;interactive&#x2F;2026&#x2F;12&#x2F;09&#x2F;wo...",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798402904,
-      "score": 66,
+      "score": 157,
       "category": "llm",
       "tags": [
         "国际"
