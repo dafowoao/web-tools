@@ -1,7 +1,33 @@
 {
-  "updated": "2026-12-30 05:08 UTC",
-  "count": 13,
+  "updated": "2026-12-30 15:47 UTC",
+  "count": 12,
   "items": [
+    {
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798632602,
+      "score": 32,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798612519,
+      "score": 218,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
     {
       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
       "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
@@ -9,60 +35,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798605567,
-      "score": 7,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798598826,
-      "score": 54,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
-      "url": "https://github.com/Kaiyao-Ge/vg-api",
-      "desc": "Hi HN, I&#x27;m developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes.At very begining I was just tormented by CG homework, because",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798596008,
-      "score": 10,
+      "score": 970,
       "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "ChatGPT is not your friend",
-      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798592968,
-      "score": 141,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Oooops they did it again",
-      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798589098,
-      "score": 32,
-      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -74,8 +48,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798577458,
-      "score": 423,
-      "category": "llm",
+      "score": 709,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -87,7 +61,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798559109,
-      "score": 485,
+      "score": 570,
       "category": "tools",
       "tags": [
         "国际"
@@ -100,8 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798557386,
-      "score": 119,
-      "category": "industry",
+      "score": 247,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -113,21 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798553795,
-      "score": 1594,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-      "url": "https://github.com/constantterm/gln",
-      "desc": "https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;was-maths-grand-u...",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798545502,
-      "score": 310,
-      "category": "tools",
+      "score": 1719,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -139,7 +100,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798543835,
-      "score": 86,
+      "score": 165,
       "category": "industry",
       "tags": [
         "国际"
@@ -152,21 +113,47 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798524421,
-      "score": 10,
+      "score": 53,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-      "url": "https://melb.now/",
+      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+      "desc": "https:&#x2F;&#x2F;boingboing.net&#x2F;2026&#x2F;12&#x2F;27&#x2F;1700-rave-tapes-uploaded-t...https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1988-1991https:&#x2F;&#x2F;archive.org&#x2F;deta",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798492322,
+      "score": 268,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "desc": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS.Before you can even see a question, the app blocks you from continuing unless ",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798476260,
+      "score": 743,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798521137,
-      "score": 101,
-      "category": "industry",
+      "ts": 1798402904,
+      "score": 66,
+      "category": "llm",
       "tags": [
         "国际"
       ]
