@@ -1,55 +1,42 @@
 {
-  "updated": "2026-12-30 21:49 UTC",
-  "count": 12,
+  "updated": "2026-12-31 05:11 UTC",
+  "count": 10,
   "items": [
     {
-      "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
-      "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798662051,
-      "score": 20,
+      "ts": 1798690923,
+      "score": 18,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Nobody asked for this AI future",
-      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798661645,
-      "score": 86,
+      "ts": 1798679672,
+      "score": 279,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "url": "https://arxiv.org/abs/2612.40127",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798658195,
-      "score": 35,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ooops they did it again [video]",
-      "url": "https://media.ccc.de/v/40c3-4034-ooops-they-did-it-again",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798655283,
-      "score": 15,
-      "category": "llm",
+      "ts": 1798670087,
+      "score": 115,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -61,8 +48,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798654174,
-      "score": 344,
-      "category": "industry",
+      "score": 491,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -74,8 +61,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798649414,
-      "score": 709,
-      "category": "industry",
+      "score": 1025,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -87,8 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798648709,
-      "score": 500,
-      "category": "industry",
+      "score": 877,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -100,34 +87,21 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798648475,
-      "score": 275,
+      "score": 469,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Beating Neural Nets with Code",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "title": "Oooops they did it again [video]",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798612519,
-      "score": 303,
+      "ts": 1798589098,
+      "score": 73,
       "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
-      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
-      "desc": "https:&#x2F;&#x2F;boingboing.net&#x2F;2026&#x2F;12&#x2F;27&#x2F;1700-rave-tapes-uploaded-t...https:&#x2F;&#x2F;archive.org&#x2F;details&#x2F;rave-tapes-1988-1991https:&#x2F;&#x2F;archive.org&#x2F;deta",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798492322,
-      "score": 377,
-      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -139,8 +113,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798476260,
-      "score": 1042,
-      "category": "industry",
+      "score": 1106,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -152,8 +126,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798402904,
-      "score": 157,
-      "category": "llm",
+      "score": 173,
+      "category": "tools",
       "tags": [
         "国际"
       ]
