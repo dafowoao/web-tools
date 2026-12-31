@@ -1,7 +1,72 @@
 {
-  "updated": "2026-12-31 16:00 UTC",
-  "count": 12,
+  "updated": "2026-12-31 21:49 UTC",
+  "count": 15,
   "items": [
+    {
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798751555,
+      "score": 33,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Anthropic is f***ing done [video]",
+      "url": "https://www.youtube.com/watch?v=l86856vWoec",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798750594,
+      "score": 19,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798745242,
+      "score": 69,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798745184,
+      "score": 50,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "desc": "https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain:https:&#x2F;&#x2F;www.t",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798734144,
+      "score": 457,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
     {
       "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
       "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
@@ -9,8 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798729764,
-      "score": 28,
-      "category": "industry",
+      "score": 242,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -18,12 +83,12 @@
     {
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "desc": "",
+      "desc": "https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902https:&#x2F;&#x2F;x.com&#x2F;thsottiaux&#x2F;status&#x2F;2138705110570336332",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798729285,
-      "score": 249,
-      "category": "industry",
+      "score": 1184,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -35,21 +100,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798724941,
-      "score": 5,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "4chan has now banned real pornography site-wide",
-      "url": "https://news.ycombinator.com/item?id=51131916",
-      "desc": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798720299,
-      "score": 238,
-      "category": "industry",
+      "score": 110,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -61,20 +113,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798708593,
-      "score": 377,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798707046,
-      "score": 968,
+      "score": 477,
       "category": "llm",
       "tags": [
         "国际"
@@ -87,34 +126,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798649414,
-      "score": 1250,
+      "score": 1262,
       "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798648709,
-      "score": 1098,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798648475,
-      "score": 659,
-      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -126,7 +139,20 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798642296,
-      "score": 45,
+      "score": 97,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+      "url": "https://github.com/pgmesa/raxis",
+      "desc": "Hey there!For three and a half years I&#x27;ve wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much. After two projects of my own,",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798639521,
+      "score": 43,
       "category": "llm",
       "tags": [
         "国际"
@@ -139,7 +165,20 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798557515,
-      "score": 27,
+      "score": 85,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+      "url": "https://foxmot.com/",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798553480,
+      "score": 39,
       "category": "llm",
       "tags": [
         "国际"
@@ -152,7 +191,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798551198,
-      "score": 17,
+      "score": 108,
       "category": "llm",
       "tags": [
         "国际"
