@@ -1,54 +1,93 @@
 {
-  "updated": "2026-12-31 21:49 UTC",
-  "count": 15,
+  "updated": "2027-01-01 05:36 UTC",
+  "count": 12,
   "items": [
     {
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "desc": "",
+      "title": "Tell HN: Today I have some hope about programming",
+      "url": "https://news.ycombinator.com/item?id=51142125",
+      "desc": "today i got rid of chatgpt after having gotten rid of claude a while back. i can&#x27;t deal with the creeping lies and sneakiness. it wasn&#x27;t a hard decision.i went into some of my code to see fo",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798751555,
-      "score": 33,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Anthropic is f***ing done [video]",
-      "url": "https://www.youtube.com/watch?v=l86856vWoec",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798750594,
-      "score": 19,
+      "ts": 1798771508,
+      "score": 97,
       "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
-      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "desc": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any po",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798756382,
+      "score": 429,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798745242,
-      "score": 69,
+      "ts": 1798754710,
+      "score": 164,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "desc": "OK, after recent events, I guess I&#x27;m going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it&#x27;s now borderline unusable; it makes too man",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798754700,
+      "score": 243,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798754700,
+      "score": 39,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "title": "Humans will walk on the moon again before HS2 is finished",
       "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798745184,
-      "score": 50,
+      "score": 71,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "desc": "https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798742142,
+      "score": 719,
       "category": "llm",
       "tags": [
         "国际"
@@ -61,20 +100,20 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798734144,
-      "score": 457,
-      "category": "tools",
+      "score": 782,
+      "category": "llm",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798729764,
-      "score": 242,
+      "ts": 1798729797,
+      "score": 31,
       "category": "tools",
       "tags": [
         "国际"
@@ -87,112 +126,34 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798729285,
-      "score": 1184,
+      "score": 1366,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Unrequested \"safety\" changes by Claude",
-      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798724941,
-      "score": 110,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798708593,
-      "score": 477,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798649414,
-      "score": 1262,
+      "ts": 1798727765,
+      "score": 35,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "JD.com to train 100k engineers to run robots remotely",
-      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+      "title": "Alain Carpentier Has Died. His Cardiac Surgery Innovations Saved Millions",
+      "url": "https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798642296,
-      "score": 97,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
-      "url": "https://github.com/pgmesa/raxis",
-      "desc": "Hey there!For three and a half years I&#x27;ve wanted to know what really happens inside PyTorch when you add two tensors, and why it is so fast while supporting so much. After two projects of my own,",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798639521,
-      "score": 43,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Nice Plaintext Formats",
-      "url": "https://aartaka.me/plaintext-formats.html",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798557515,
-      "score": 85,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
-      "url": "https://foxmot.com/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798553480,
-      "score": 39,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798551198,
-      "score": 108,
-      "category": "llm",
+      "ts": 1798638059,
+      "score": 5,
+      "category": "industry",
       "tags": [
         "国际"
       ]
