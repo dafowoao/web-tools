@@ -1,7 +1,72 @@
 {
-  "updated": "2027-01-01 16:23 UTC",
-  "count": 12,
+  "updated": "2027-01-02 01:04 UTC",
+  "count": 14,
   "items": [
+    {
+      "title": "Porkbun's AI-generated blog post shilling for .web",
+      "url": "https://porkbun.com/tld/web",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798843398,
+      "score": 14,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798836843,
+      "score": 124,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "desc": "I&#x27;ve been using Travis CI for a while now. Yesterday I got this notification:Dear Customer,First, thank you for your continued support over the years. The Travis CI team has cherished the opportu",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798829315,
+      "score": 312,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+      "url": "https://github.com/calebj0seph/yonder",
+      "desc": "I built this as I often work on computer graphics-adjacent projects where my agents frequently need to render things on the GPU and capture them, or run tests that involve the GPU. I have my agents of",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798823270,
+      "score": 17,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798821510,
+      "score": 253,
+      "category": "tools",
+      "tags": [
+        "国际"
+      ]
+    },
     {
       "title": "The frustrations of Show HN in the AI age",
       "url": "https://timjansen.id/p/feed/post/21",
@@ -9,21 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798818140,
-      "score": 44,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "We exposed customer account details on December 30",
-      "url": "https://37signals.com/notice/2026-12-30/post-mortem",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798816272,
-      "score": 42,
-      "category": "llm",
+      "score": 281,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -35,21 +87,47 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798816169,
-      "score": 33,
+      "score": 173,
       "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "desc": "",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "desc": "If 2026 has taught us anything, it&#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. Wit",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798815889,
-      "score": 104,
-      "category": "llm",
+      "ts": 1798812739,
+      "score": 212,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "desc": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my &quot;retirement plan&quot; except I was able to do it bef",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798810159,
+      "score": 154,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "desc": "Last time I posted this, 11\nmonths ago: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46796779",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798808689,
+      "score": 395,
+      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -61,59 +139,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798807570,
-      "score": 429,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "url": "https://news.ycombinator.com/item?id=51145835",
-      "desc": "I am sure this &quot;isn&#x27;t news&quot; to many of you, but until my partner&#x27;s mail provider locked her out of her account this morning I didn&#x27;t realise that you cannot ever change your e",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798804957,
-      "score": 270,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "desc": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any po",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798756382,
-      "score": 827,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: Good alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "desc": "OK, after recent events, I guess I&#x27;m going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it&#x27;s now borderline unusable; it makes too man",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798754700,
-      "score": 493,
-      "category": "tools",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Humans will walk on the Moon again before HS2 is finished",
-      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798745184,
-      "score": 144,
+      "score": 869,
       "category": "tools",
       "tags": [
         "国际"
@@ -126,33 +152,33 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798742142,
-      "score": 983,
-      "category": "llm",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-      "desc": "",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798605353,
-      "score": 142,
+      "score": 1077,
       "category": "industry",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Nice Plaintext Formats",
-      "url": "https://aartaka.me/plaintext-formats.html",
+      "title": "Show HN: Big Wide – A social network built on RSS",
+      "url": "https://bigwide.net/",
+      "desc": "I&#x27;m Tim, creator of the Big Wide network project (bigwide.net).This summer I came across rss.chat, a project by Dave Winer that showed how to make comments available via RSS. No RSS reader suppor",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798736271,
+      "score": 117,
+      "category": "llm",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Forest Trail",
+      "url": "https://foresttrail.pages.dev/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798557515,
-      "score": 165,
+      "ts": 1798671677,
+      "score": 16,
       "category": "llm",
       "tags": [
         "国际"
