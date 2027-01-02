@@ -1,16 +1,29 @@
 {
-  "updated": "2027-01-02 01:04 UTC",
-  "count": 14,
+  "updated": "2027-01-02 11:06 UTC",
+  "count": 13,
   "items": [
     {
-      "title": "Porkbun's AI-generated blog post shilling for .web",
-      "url": "https://porkbun.com/tld/web",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798843398,
-      "score": 14,
-      "category": "tools",
+      "ts": 1798852487,
+      "score": 279,
+      "category": "industry",
+      "tags": [
+        "国际"
+      ]
+    },
+    {
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "desc": "",
+      "source": "Hacker News",
+      "sourceColor": "#ff6600",
+      "ts": 1798839854,
+      "score": 163,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -22,8 +35,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798836843,
-      "score": 124,
-      "category": "llm",
+      "score": 240,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -35,21 +48,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798829315,
-      "score": 312,
-      "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
-      "url": "https://github.com/calebj0seph/yonder",
-      "desc": "I built this as I often work on computer graphics-adjacent projects where my agents frequently need to render things on the GPU and capture them, or run tests that involve the GPU. I have my agents of",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798823270,
-      "score": 17,
-      "category": "industry",
+      "score": 400,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -61,8 +61,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798821510,
-      "score": 253,
-      "category": "tools",
+      "score": 311,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -74,8 +74,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798818140,
-      "score": 281,
-      "category": "tools",
+      "score": 399,
+      "category": "industry",
       "tags": [
         "国际"
       ]
@@ -87,8 +87,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798816169,
-      "score": 173,
-      "category": "tools",
+      "score": 186,
+      "category": "llm",
       "tags": [
         "国际"
       ]
@@ -100,7 +100,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798812739,
-      "score": 212,
+      "score": 574,
       "category": "industry",
       "tags": [
         "国际"
@@ -113,21 +113,8 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798810159,
-      "score": 154,
+      "score": 246,
       "category": "industry",
-      "tags": [
-        "国际"
-      ]
-    },
-    {
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "desc": "Last time I posted this, 11\nmonths ago: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46796779",
-      "source": "Hacker News",
-      "sourceColor": "#ff6600",
-      "ts": 1798808689,
-      "score": 395,
-      "category": "tools",
       "tags": [
         "国际"
       ]
@@ -139,7 +126,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798807570,
-      "score": 869,
+      "score": 974,
       "category": "tools",
       "tags": [
         "国际"
@@ -152,7 +139,7 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798742142,
-      "score": 1077,
+      "score": 1116,
       "category": "industry",
       "tags": [
         "国际"
@@ -165,20 +152,20 @@
       "source": "Hacker News",
       "sourceColor": "#ff6600",
       "ts": 1798736271,
-      "score": 117,
-      "category": "llm",
+      "score": 141,
+      "category": "tools",
       "tags": [
         "国际"
       ]
     },
     {
-      "title": "Forest Trail",
-      "url": "https://foresttrail.pages.dev/",
+      "title": "Turn your Mermaid architecture into claymotion",
+      "url": "https://suvirbhargav.github.io/claymaid/",
       "desc": "",
       "source": "Hacker News",
       "sourceColor": "#ff6600",
-      "ts": 1798671677,
-      "score": 16,
+      "ts": 1798706601,
+      "score": 143,
       "category": "llm",
       "tags": [
         "国际"
